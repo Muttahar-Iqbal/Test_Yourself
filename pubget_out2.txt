@@ -1,0 +1,6 @@
+Resolving dependencies...
+The current Dart SDK version is 3.9.2.
+
+Because pdfrx 2.4.3 requires SDK version ^3.10.0 and no versions of pdfrx match >2.4.3 <3.0.0, pdfrx ^2.4.3 is forbidden.
+So, because quizdy depends on pdfrx ^2.4.3, version solving failed.
+Failed to update packages.

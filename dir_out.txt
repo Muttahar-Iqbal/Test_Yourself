@@ -1,0 +1,50 @@
+ Volume in drive C has no label.
+ Volume Serial Number is D6FC-D8FC
+
+ Directory of C:\Users\hp\Desktop\quizdy-main
+
+06/09/2026  08:50 AM    <DIR>          .
+06/09/2026  08:26 AM    <DIR>          ..
+06/09/2026  08:26 AM    <DIR>          .agents
+06/09/2026  08:26 AM    <DIR>          .claude
+06/09/2026  08:26 AM               457 .gitattributes
+06/09/2026  08:31 AM    <DIR>          .github
+06/09/2026  08:26 AM               985 .gitignore
+06/09/2026  08:26 AM             1,706 .metadata
+06/09/2026  08:26 AM    <DIR>          .vscode
+06/09/2026  08:26 AM               758 analysis_options.yaml
+06/09/2026  08:38 AM               299 analyze_out.txt
+06/09/2026  08:33 AM    <DIR>          android
+06/09/2026  08:26 AM               244 app_config.json
+06/09/2026  08:26 AM            23,346 CHANGELOG.md
+06/09/2026  08:26 AM             2,735 CODE_OF_CONDUCT.md
+06/09/2026  08:26 AM             6,217 CONTRIBUTING.md
+06/09/2026  08:26 AM               184 devtools_options.yaml
+06/09/2026  08:50 AM                 0 dir_out.txt
+06/09/2026  08:26 AM    <DIR>          docs
+06/09/2026  08:26 AM    <DIR>          images
+06/09/2026  08:26 AM    <DIR>          ios
+06/09/2026  08:26 AM               157 l10n.yaml
+06/09/2026  08:26 AM    <DIR>          lib
+06/09/2026  08:26 AM            35,149 LICENSE
+06/09/2026  08:26 AM    <DIR>          linux
+06/09/2026  08:26 AM    <DIR>          macos
+06/09/2026  08:26 AM    <DIR>          pencil-designs
+06/09/2026  08:26 AM             5,410 PRIVACY.md
+06/09/2026  08:38 AM               299 pubget_out.txt
+06/09/2026  08:44 AM               283 pubget_out2.txt
+06/09/2026  08:26 AM            42,261 pubspec.lock
+06/09/2026  08:43 AM             5,011 pubspec.yaml
+06/09/2026  08:26 AM             4,939 README.md
+06/09/2026  08:26 AM            35,144 sample.quiz
+06/09/2026  08:26 AM            36,023 sample_associated.quiz
+06/09/2026  08:26 AM             3,234 SECURITY.md
+06/09/2026  08:26 AM    <DIR>          snap
+06/09/2026  08:26 AM             1,006 SUPPORT.md
+06/09/2026  08:26 AM    <DIR>          test
+06/09/2026  08:38 AM               299 test_out.txt
+06/09/2026  08:26 AM    <DIR>          web
+06/09/2026  08:26 AM    <DIR>          widgetbook
+06/09/2026  08:26 AM    <DIR>          windows
+              24 File(s)        206,146 bytes
+              19 Dir(s)  31,389,966,336 bytes free

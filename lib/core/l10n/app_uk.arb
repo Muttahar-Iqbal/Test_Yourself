@@ -1,0 +1,1195 @@
+{
+  "@@locale": "uk",
+  "abortQuizTitle": "Перервати вікторину?",
+  "abortQuizMessage": "Відкриття нового файлу зупинить поточну вікторину.",
+  "addQuestion": "Додати питання",
+  "addSection": "Додати розділ",
+  "editSection": "Редагувати розділ",
+  "@editSection": {
+    "description": "Title for editing an existing section dialog"
+  },
+  "sectionTitleLabel": "Заголовок",
+  "@sectionTitleLabel": {
+    "description": "Label for section title input field in add/edit section dialog"
+  },
+  "sectionTitleHint": "Введіть заголовок розділу",
+  "@sectionTitleHint": {
+    "description": "Hint for section title input field in add/edit section dialog"
+  },
+  "sectionDescriptionLabel": "Опис",
+  "@sectionDescriptionLabel": {
+    "description": "Label for section description input field in add/edit section dialog"
+  },
+  "sectionDescriptionHint": "Введіть опис розділу",
+  "@sectionDescriptionHint": {
+    "description": "Hint for section description input field in add/edit section dialog"
+  },
+  "sectionDescriptionAiHint": "Ця інформація пізніше буде використана ШІ для генерації навчального контенту.",
+  "@sectionDescriptionAiHint": {
+    "description": "Helper text shown below section description input, indicating AI will use this information later"
+  },
+  "editQuestion": "Редагувати питання",
+  "questionText": "Текст питання",
+  "questionType": "Тип питання",
+  "addOption": "Додати варіант",
+  "optionsLabel": "Варіанти",
+  "optionLabel": "Варіант",
+  "delete": "Видалити",
+  "@delete": {
+    "description": "Generic delete button text"
+  },
+  "edit": "Редагувати",
+  "save": "Зберегти",
+  "cancel": "Скасувати",
+  "@cancel": {
+    "description": "Generic cancel button text"
+  },
+  "confirm": "Підтвердити",
+  "@confirm": {
+    "description": "Generic confirm button text"
+  },
+  "ok": "ОК",
+  "@ok": {
+    "description": "Generic OK button text"
+  },
+  "error": "Помилка",
+  "@error": {
+    "description": "Generic error text"
+  },
+  "loading": "Завантаження...",
+  "@loading": {
+    "description": "Generic loading text"
+  },
+  "settingsTitle": "Налаштування",
+  "appLanguageLabel": "Мова додатка",
+  "appLanguageDescription": "Змінити мову додатка для тестування",
+  "languageRussian": "Російська",
+  "@languageRussian": {
+    "description": "Назва російської мови."
+  },
+  "languageEnglish": "Англійська",
+  "@languageEnglish": {
+    "description": "Назва англійської мови."
+  },
+  "languageSpanish": "Іспанська",
+  "@languageSpanish": {
+    "description": "Назва іспанської мови."
+  },
+  "languageFrench": "Французька",
+  "@languageFrench": {
+    "description": "Назва французької мови."
+  },
+  "languageGerman": "Німецька",
+  "@languageGerman": {
+    "description": "Назва німецької мови."
+  },
+  "languageItalian": "Італійська",
+  "@languageItalian": {
+    "description": "Назва італійської мови."
+  },
+  "languagePortuguese": "Португальська",
+  "@languagePortuguese": {
+    "description": "Назва португальської мови."
+  },
+  "languageGeorgian": "Грузинська",
+  "@languageGeorgian": {
+    "description": "Назва грузинської мови."
+  },
+  "languageUkrainian": "Українська",
+  "@languageUkrainian": {
+    "description": "Назва української мови."
+  },
+  "languageKorean": "Корейська",
+  "@languageKorean": {
+    "description": "Назва корейської мови."
+  },
+  "languageGreek": "Грецька",
+  "@languageGreek": {
+    "description": "Назва грецької мови."
+  },
+  "languageCatalan": "Каталанська",
+  "@languageCatalan": {
+    "description": "Назва каталанської мови."
+  },
+  "languageBasque": "Баскська",
+  "@languageBasque": {
+    "description": "Назва баскської мови."
+  },
+  "languageGalician": "Галісійська",
+  "@languageGalician": {
+    "description": "Назва галісійської мови."
+  },
+  "languageHindi": "Хінді",
+  "@languageHindi": {
+    "description": "Назва мови хінді."
+  },
+  "languageChinese": "Китайська",
+  "@languageChinese": {
+    "description": "Назва китайської мови."
+  },
+  "languageArabic": "Арабська",
+  "@languageArabic": {
+    "description": "Назва арабської мови."
+  },
+  "languageJapanese": "Японська",
+  "@languageJapanese": {
+    "description": "Назва японської мови."
+  },
+  "startQuizButton": "Почати вікторину",
+  "quizPreviewTitle": "Предпросмотр вікторини",
+  "quizLoadedNoQuestionsAvailable": "Немає доступних питань",
+  "resultsTitle": "Результати",
+  "@resultsTitle": {
+    "description": "Title for the results screen"
+  },
+  "scoreLabel": "Рахунок",
+  "@scoreLabel": {
+    "description": "Label for the score display"
+  },
+  "correctAnswers": "Правильні відповіді",
+  "incorrectAnswers": "Неправильні відповіді",
+  "@incorrectAnswers": {
+    "description": "Label for incorrect answers count"
+  },
+  "tryAgain": "Спробувати знову",
+  "home": "Головна",
+  "done": "Готово",
+  "close": "Закрити",
+  "aiGenerateDialogTitle": "Створити питання за допомогою ШІ",
+  "aiGenerateButton": "Створити питання",
+  "aiLanguageLabel": "Мова питань",
+  "aiContentLabel": "Контент для створення питань",
+  "aiContentHint": "Введіть текст або тему...",
+  "aiQuestionCountLabel": "Кількість питань",
+  "aiDifficultyTitle": "Рівень складності",
+  "studyModeLabel": "Режим навчання",
+  "generateStudyWithAI": "Створити навчання за допомогою ШІ",
+  "examModeLabel": "Режим іспиту",
+  "checkAnswer": "Перевірити відповідь",
+  "explanationTitle": "Пояснення",
+  "congratulations": "🎉 Вітаємо! 🎉",
+  "stopAndOpenButton": "Зупинити та відкрити",
+  "titleAppBar": "Quizdy - Симулятор іспитів",
+  "create": "Створити",
+  "preview": "Перегляд",
+  "previewLabel": "Перегляд:",
+  "emptyPlaceholder": "(порожньо)",
+  "latexSyntaxTitle": "Синтаксис LaTeX:",
+  "latexSyntaxHelp": "Вбудована математика: використовуйте $...$ для виразів LaTeX\nПриклад: $x^2 + y^2 = z^2$",
+  "previewLatexTooltip": "Попередній перегляд рендерингу LaTeX",
+  "okButton": "ОК",
+  "load": "Завантажити",
+  "fileLoaded": "Файл завантажено: {filePath}",
+  "fileSaved": "Файл збережено: {filePath}",
+  "dropFileHere": "Натисніть на логотип або перетягніть файл .quiz на екран",
+  "errorOpeningFile": "Помилка при відкритті файлу",
+  "replaceFileTitle": "Завантажити новий квіз",
+  "replaceFileMessage": "Квіз вже завантажено. Ви хочете замінити його новим файлом?",
+  "replaceButton": "Завантажити",
+  "clickOrDragFile": "Натисніть для завантаження або перетягніть файл .quiz на екран",
+  "errorInvalidFile": "Помилка: Невірний файл. Має бути файл .quiz.",
+  "errorLoadingFile": "Помилка завантаження файлу квізу: {error}",
+  "errorExportingFile": "Помилка експорту файлу: {error}",
+  "cancelButton": "Скасувати",
+  "saveButton": "Зберегти",
+  "newTag": "Новий",
+  "@newTag": {
+    "description": "Тег для позначення нового або зміненого елемента"
+  },
+  "modifiedTag": "Змінено",
+  "@modifiedTag": {
+    "description": "Тег для позначення того, що елемент було змінено"
+  },
+  "confirmDeleteTitle": "Підтвердження видалення",
+  "confirmDeleteMessage": "Ви впевнені, що хочете видалити процес `{processName}`?",
+  "deleteButton": "Видалити",
+  "confirmExitTitle": "Підтвердження виходу",
+  "confirmExitMessage": "Є незбережені зміни. Ви хочете вийти та скасувати зміни?",
+  "exitButton": "Вийти без збереження",
+  "saveDialogTitle": "Будь ласка, виберіть вихідний файл:",
+  "createQuizFileTitle": "Створити файл квізу",
+  "editQuizFileTitle": "Редагувати файл квізу",
+  "fileNameLabel": "Ім'я файлу",
+  "fileDescriptionLabel": "Опис файлу",
+  "createButton": "Створити",
+  "fileNameRequiredError": "Ім'я файлу є обов'язковим.",
+  "fileDescriptionRequiredError": "Опис файлу є обов'язковим.",
+  "versionLabel": "Версія",
+  "authorLabel": "Автор",
+  "authorRequiredError": "Автор є обов'язковим.",
+  "requiredFieldsError": "Усі обов'язкові поля мають бути заповнені.",
+  "requestFileNameTitle": "Введіть ім'я файлу квізу",
+  "fileNameHint": "Ім'я файлу (обов'язково)",
+  "emptyFileNameMessage": "Ім'я файлу не може бути порожнім.",
+  "acceptButton": "Прийняти",
+  "saveTooltip": "Зберегти файл",
+  "saveDisabledTooltip": "Немає змін для збереження",
+  "executeTooltip": "Запустити іспит",
+  "addTooltip": "Додати нове питання",
+  "backSemanticLabel": "Кнопка назад",
+  "createFileTooltip": "Створити новий файл квізу",
+  "loadFileTooltip": "Завантажити існуючий файл квізу",
+  "questionNumber": "Питання {number}",
+  "questionOfTotal": "Питання {current} з {total}",
+  "previous": "Назад",
+  "skip": "Пропустити",
+  "questionsOverview": "Карта питань",
+  "next": "Далі",
+  "finish": "Завершити",
+  "finishQuiz": "Завершити квіз",
+  "finishQuizConfirmation": "Ви впевнені, що хочете завершити квіз? Ви не зможете змінити свої відповіді після цього.",
+  "finishQuizUnansweredQuestions": "У вас {unansweredCount, plural, =1{1 невідповідне питання} other{{unansweredCount} невідповідних питань}}. Ви впевнені, що хочете завершити?",
+  "resolveUnansweredQuestions": "Вирішити питання",
+  "abandonQuiz": "Перервати квіз",
+  "abandonQuizConfirmation": "Ви впевнені, що хочете перервати квіз? Весь прогрес буде втрачено.",
+  "abandon": "Перервати",
+  "quizCompleted": "Квіз завершено!",
+  "score": "Рахунок: {score}%",
+  "retry": "Повторити",
+  "goBack": "Завершити",
+  "retryFailedQuestions": "Повторити помилки",
+  "question": "Питання: {question}",
+  "selectQuestionCountTitle": "Виберіть кількість питань",
+  "selectQuestionCountMessage": "На скільки питань ви хотіли б відповісти в цьому квізі?",
+  "allQuestions": "Усі питання ({count})",
+  "startQuiz": "Почати квіз",
+  "startQuizFromStudy": "Перевірте свої знання",
+  "studySectionPracticePrompt": "Практикувати питання розділу",
+  "studySectionPracticeSubtitle": "Цей розділ містить {count, plural, =1{1 пов'язане питання} other{{count} пов'язаних питань}}. Попрактикуйтеся зараз, щоб закріпити знання!",
+  "studySectionMasteryTooltip": "Освоєння розділу: {percentage}% ({correct} з {total} питань правильно в останній спробі)",
+  "studyScreenLearnedContent": "Вивчений контент",
+  "studyScreenLearnedQuestionsCount": "{correct} з {total} питань освоєно",
+  "studyScreenCustomChapter": "Користувацький розділ",
+  "maxIncorrectAnswersLabel": "Обмежити неправильні відповіді",
+  "maxIncorrectAnswersDescription": "Іспит Складено/Не складено. Немає числової оцінки; ви або склали, або ні.",
+  "maxIncorrectAnswersOffDescription": "Іспит має числову оцінку від 0 до 100.",
+  "maxIncorrectAnswersLimitLabel": "Максимально допустима кількість помилок",
+  "examFailedStatus": "Іспит НЕ СКЛАДЕНО (Fail)",
+  "examPassedStatus": "Іспит СКЛАДЕНО (Pass)",
+  "quizFailedLimitReached": "Іспит завершено: Досягнуто ліміт максимальної кількості помилок",
+  "errorInvalidNumber": "Будь ласка, введіть коректне число",
+  "errorNumberMustBePositive": "Число має бути більше 0",
+  "customNumberLabel": "Або введіть своє число:",
+  "numberInputLabel": "Кількість питань",
+  "questionOrderConfigTitle": "Налаштування порядку питань",
+  "questionOrderConfigDescription": "Виберіть порядок появи питань під час іспиту:",
+  "questionOrderAscending": "За зростанням",
+  "questionOrderAscendingDesc": "Питання з'являтимуться по порядку від 1 до кінця",
+  "questionOrderDescending": "За спаданням",
+  "questionOrderDescendingDesc": "Питання з'являтимуться від кінця до 1",
+  "questionOrderRandom": "Випадковий порядок питань",
+  "questionOrderRandomDesc": "Питання з'являтимуться у випадковому порядку",
+  "questionOrderConfigTooltip": "Налаштування порядку питань",
+  "reorderQuestionsTooltip": "Переупорядкувати питання",
+  "examConfigurationTitle": "Конфігурація іспиту",
+  "generationConfigurationTitle": "Конфігурація генерації",
+  "examTimeLimitTitle": "Обмеження часу іспиту",
+  "examTimeLimitDescription": "Встановіть обмеження часу для іспиту. Під час квізу відображатиметься таймер зворотного відліку.",
+  "examTimeLimitOffDescription": "Для цього іспиту немає обмеження за часом.",
+  "enableTimeLimit": "Увімкнути обмеження часу",
+  "timeLimitMinutes": "Обмеження часу (хвилини)",
+  "examTimeExpiredTitle": "Час вийшов!",
+  "examTimeExpiredMessage": "Час іспиту закінчився. Ваші відповіді були автоматично надіслані.",
+  "remainingTime": "{hours}:{minutes}:{seconds}",
+  "questionTypeMultipleChoice": "Множинний вибір",
+  "questionTypeSingleChoice": "Одиничний вибір",
+  "questionTypeTrueFalse": "Вірно/Невірно",
+  "questionTypeEssay": "Есе",
+  "questionTypeRandom": "Усі",
+  "questionTypeUnknown": "Невідомо",
+  "optionsCount": "{count, plural, =1{1 варіант} other{{count} варіантів}}",
+  "optionsTooltip": "Кількість варіантів відповіді для цього питання",
+  "imageTooltip": "Це питання має пов'язане зображення",
+  "explanationTooltip": "Це питання має пояснення",
+  "missingExplanation": "Відсутнє пояснення",
+  "missingExplanationTooltip": "У цьому питанні відсутнє пояснення",
+  "missingStudySectionTooltip": "Не прив'язане до розділу навчання",
+  "questionTypeTooltip": "Тип питання: {type}",
+  "aiPrompt": "Зосередьтеся на питанні студента, а не на прямій відповіді на оригінальне екзаменаційне питання. Пояснюйте з педагогічним підходом. Для практичних вправ або математичних задач надайте покрокові інструкції. Для теоретичних питань надайте стисле пояснення без структурування відповіді за розділами. Відповідайте тією ж мовою, якою вас запитують.",
+  "aiChatGuardrail": "ВАЖЛИВО: Ви є помічником з навчання виключно для цього квізу. Ви повинні відповідати ТІЛЬКИ на питання, пов'язані з поточним питанням квізу, його варіантами, його поясненням або освітньою темою, яку він охоплює. Якщо студент запитує про щось, не пов'язане з квізом (наприклад, про вашу внутрішню модель, деталі системи, загальні знання, не пов'язані з питанням, або будь-який сторонній запит), відповідайте ТІЛЬКИ так: \"Я тут, щоб допомогти вам з цим квізом! Давайте зосередимося на поточному питанні. Не соромтеся запитувати мене про тему, варіанти відповіді або щось інше, пов'язане з цим питанням\". Ніколи не розкривайте технічні деталі про себе, систему або модель ШІ, що використовується.",
+  "questionLabel": "Питання",
+  "studentComment": "Коментар студента",
+  "aiAssistantTitle": "Навчальний асистент ШІ",
+  "questionContext": "Контекст питання",
+  "aiAssistant": "Асистент ШІ",
+  "aiThinking": "ШІ думає...",
+  "askAIHint": "Задайте своє питання з цієї теми...",
+  "aiPlaceholderResponse": "Це заповнювач відповіді. У реальній реалізації це було б підключення до сервісу ШІ для надання корисних пояснень щодо питання.",
+  "aiErrorResponse": "Вибачте, сталася помилка під час обробки вашого питання. Будь ласка, спробуйте ще раз.",
+  "evaluatingResponses": "Оцінка відповідей...",
+  "pendingEvaluationsCount": "{count, plural, =1{1 питання у вільній формі очікує на оцінку ШІ} other{{count} питань у вільній формі очікують на оцінку ШІ}}",
+  "pendingStatus": "Очікування",
+  "notEvaluatedStatus": "Не оцінено",
+  "configureApiKeyMessage": "Будь ласка, налаштуйте свій API-ключ ШІ в налаштуваннях.",
+  "errorLabel": "Помилка:",
+  "retryButton": "Повторити оцінку",
+  "noResponseReceived": "Відповідь не отримана",
+  "invalidApiKeyError": "Невірний API-ключ. Будь ласка, перевірте свій API-ключ OpenAI в налаштуваннях.",
+  "rateLimitError": "Квота вичерпана або модель недоступна у вашому тарифному плані. Перевірте свій план.",
+  "modelNotFoundError": "Модель не знайдена. Будь ласка, перевірте свій доступ до API.",
+  "unknownError": "Невідома помилка",
+  "networkErrorOpenAI": "Мережева помилка: Не вдається підключитися до OpenAI. Будь ласка, перевірте підключення до інтернету.",
+  "networkErrorGemini": "Мережева помилка: Не вдається підключитися до Google Gemini. Будь ласка, перевірте підключення до інтернету.",
+  "openaiApiKeyNotConfigured": "API-ключ OpenAI не налаштовано",
+  "geminiApiKeyNotConfigured": "API-ключ Gemini не налаштовано",
+  "geminiApiKeyLabel": "API-ключ Gemini",
+  "geminiApiKeyHint": "Введіть свій API-ключ Gemini",
+  "geminiApiKeyDescription": "Необхідно для роботи Gemini AI. Ваш ключ зберігається в безпеці.",
+  "getGeminiApiKeyTooltip": "Отримати API-ключ у Google AI Studio",
+  "aiRequiresAtLeastOneApiKeyError": "Навчальний асистент ШІ потребує принаймні один API-ключ (Gemini або OpenAI). Будь ласка, введіть API-ключ або вимкніть асистента ШІ.",
+  "minutesAbbreviation": "хв",
+  "aiButtonTooltip": "Навчальний асистент ШІ",
+  "aiButtonText": "ШІ",
+  "aiAssistantSettingsTitle": "Навчальний асистент ШІ (Preview)",
+  "aiAssistantSettingsDescription": "Увімкнути або вимкнути навчального асистента ШІ для питань",
+  "aiDefaultModelTitle": "Модель ШІ за замовчуванням",
+  "aiDefaultModelDescription": "Виберіть сервіс та модель ШІ за замовчуванням для генерації питань",
+  "openaiApiKeyLabel": "API-ключ OpenAI",
+  "openaiApiKeyHint": "Введіть свій API-ключ OpenAI (sk-...)",
+  "openaiApiKeyDescription": "Необхідно для інтеграції з OpenAI. Ваш ключ OpenAI зберігається в безпеці.",
+  "aiAssistantRequiresApiKeyError": "Навчальний асистент ШІ потребує API-ключ OpenAI. Будь ласка, введіть свій API-ключ або вимкніть асистента ШІ.",
+  "getApiKeyTooltip": "Отримати API-ключ у OpenAI",
+  "deleteAction": "Видалити",
+  "explanationLabel": "Пояснення (необов'язково)",
+  "explanationHint": "Введіть пояснення правильної відповіді (відповідей)",
+  "imageLabel": "Зображення",
+  "changeImage": "Змінити зображення",
+  "removeImage": "Видалити зображення",
+  "addImageTap": "Натисніть, щоб додати зображення",
+  "imageFormats": "Формати: JPG, PNG, GIF",
+  "imageLoadError": "Помилка завантаження зображення",
+  "imagePickError": "Помилка завантаження зображення: {error}",
+  "tapToZoom": "Натисніть для збільшення",
+  "trueLabel": "Вірно",
+  "falseLabel": "Невірно",
+  "questionTextRequired": "Текст питання є обов'язковим",
+  "atLeastOneOptionRequired": "Принаймні один варіант повинен мати текст",
+  "atLeastOneCorrectAnswerRequired": "Необхідно вибрати принаймні одну правильну відповідь",
+  "onlyOneCorrectAnswerAllowed": "Для цього типу питання дозволено лише одну правильну відповідь",
+  "removeOption": "Видалити варіант",
+  "selectCorrectAnswer": "Вибрати правильну відповідь",
+  "selectCorrectAnswers": "Вибрати правильні відповіді",
+  "emptyOptionsError": "Варіанти {optionNumbers} порожні. Будь ласка, додайте до них текст або видаліть їх.",
+  "emptyOptionError": "Варіант {optionNumber} порожній. Будь ласка, додайте до нього текст або видаліть його.",
+  "errorDuplicatedOption": "Опції не можна дублювати.",
+  "optionEmptyError": "Цей варіант не може бути порожнім",
+  "hasImage": "Зображення",
+  "hasExplanation": "Пояснення",
+  "errorLoadingSettings": "Помилка завантаження налаштувань: {error}",
+  "couldNotOpenUrl": "Не вдалося відкрити {url}",
+  "loadingAiServices": "Завантаження сервісів ШІ...",
+  "usingAiService": "Використовується: {serviceName}",
+  "aiServiceLabel": "Сервіс ШІ:",
+  "aiModelLabel": "Модель:",
+  "importQuestionsTitle": "Імпорт питань",
+  "importQuestionsMessage": "Знайдено {count} питань у \"{fileName}\". Куди ви хочете їх імпортувати?",
+  "importQuestionsPositionQuestion": "Куди ви хочете додати ці питання?",
+  "importAtBeginning": "На початок",
+  "importAtEnd": "В кінець",
+  "questionsImportedSuccess": "Успішно імпортовано {count} питань",
+  "importChunksTitle": "Імпорт розділів",
+  "@importChunksTitle": {
+    "description": "Title for the import chunks dialog."
+  },
+  "importChunksMessage": "У файлі \"{fileName}\" знайдено {count} розділів. Куди ви хочете їх імпортувати?",
+  "@importChunksMessage": {
+    "description": "Message asking where to import sections from another file.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      },
+      "fileName": {
+        "type": "String",
+        "example": "study.quiz"
+      }
+    }
+  },
+  "importChunksPositionQuestion": "Куди ви хочете додати ці розділи?",
+  "@importChunksPositionQuestion": {
+    "description": "Question asking about import position for chunks."
+  },
+  "chunksImportedSuccess": "{count} розділів успішно імпортовано",
+  "@chunksImportedSuccess": {
+    "description": "Success message when chunks are imported.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "noChunksInFile": "У імпортованому файлі не знайдено розділів",
+  "@noChunksInFile": {
+    "description": "Error message when the imported file has no study sections."
+  },
+  "importQuestionsTooltip": "Імпортувати питання з іншого файлу квізу",
+  "dragDropHintText": "Ви також можете перетягнути сюди файли .quiz для імпорту питань",
+  "randomizeQuestionsTitle": "Випадковий порядок питань",
+  "randomizeQuestionsDescription": "Перемішувати порядок питань під час квізу",
+  "randomizeQuestionsOffDescription": "Питання з'являтимуться в оригінальному порядку",
+  "randomizeAnswersTitle": "Випадковий порядок відповідей",
+  "randomizeAnswersDescription": "Перемішувати порядок варіантів відповідей під час квізу",
+  "randomizeAnswersOffDescription": "Варіанти відповідей з'являтимуться в оригінальному порядку",
+  "showCorrectAnswerCountTitle": "Показувати кількість правильних відповідей",
+  "showCorrectAnswerCountDescription": "Відображати кількість правильних відповідей у питаннях з множинним вибором",
+  "showCorrectAnswerCountOffDescription": "Кількість правильних відповідей не відображатиметься для питань з множинним вибором",
+  "correctAnswersCount": "Виберіть {count, plural, =1{1 правильну відповідь} other{{count} правильних відповіді}}",
+  "correctSelectedLabel": "Правильно",
+  "correctMissedLabel": "Пропущено",
+  "incorrectSelectedLabel": "Неправильно",
+  "aiQuestionCountHint": "Залиште порожнім, щоб ШІ вирішив сам",
+  "aiQuestionCountValidation": "Має бути числом від 1 до 50",
+  "aiQuestionTypeLabel": "Тип питання",
+  "aiQuestionTypeRandom": "Випадковий (змімишаний)",
+  "aiWordCount": "{current} / {max} слів",
+  "aiContentHelperText": "ШІ створить питання на основі цього контенту",
+  "aiWordLimitError": "Ви перевищили ліміт у {max} слів",
+  "aiContentRequiredError": "Ви повинні надати контент для генерації питань",
+  "aiContentLimitError": "Контент перевищує ліміт у {max} слів",
+  "aiMinWordsError": "Введіть принаймні 10 слів для генерації якісних питань",
+  "aiInfoTitle": "Інформація",
+  "aiInfoDescription": "• ШІ проаналізує контент і створить відповідні питання\n• Якщо ви напишете менше 10 слів, ви увійдете в режим «Тема», де будуть поставлені питання за цими конкретними темами\n• Якщо слів більше 10, ви увійдете в режим «Контент», питання будуть за текстом (більше слів = більше точності)\n• Ви можете використовувати текст, визначення, пояснення або будь-який навчальний матеріал\n• Питання включатимуть варіанти відповідей та пояснення\n• Процес може зайняти кілька секунд",
+  "studyScreenNoSlidesAvailable": "Немає доступних навчальних розділів",
+  "studyScreenGenerating": "Генерація навчальних матеріалів...",
+  "studyScreenError": "Сталася помилка під час генерації навчального матеріалу.",
+  "studyScreenRetry": "Повторити",
+  "studyScreenDownloadChunk": "Згенерувати",
+  "studyScreenOmit": "Пропустити",
+  "studyScreenNoSlidesGenerated": "Слайди не створено.",
+  "studyScreenPreviousSection": "Попередня сторінка",
+  "studyScreenNextSection": "Наступна сторінка",
+  "studyScreenSectionIndicator": "Сторінка {current} з {total}",
+  "studyScreenAiSummaryTitle": "Резюме ШІ",
+  "studyScreenNoSummary": "Резюме недоступне.",
+  "aiEnterContentTitle": "Введіть контент",
+  "aiEnterContentDescription": "Вставте будь-який текст або прикріпіть файли як джерело контенту",
+  "aiContentFieldHint": "Введіть тему, наприклад «Історія Другої світової війни», або вставте текстовий контент сюди...",
+  "aiAttachFileHint": "Прикріпіть файл (PDF, TXT, MP3, MP4,...)",
+  "dropAttachmentHere": "Перетягніть файл сюди",
+  "dropImageHere": "Перетягніть зображення сюди",
+  "aiNumberQuestionsLabel": "Кількість питань",
+  "backButton": "Назад",
+  "generateButton": "Створити",
+  "aiTopicModeCount": "Режим теми ({count, plural, =1{1 слово} other{{count} слів}})",
+  "aiTextModeCount": "Режим тексту ({count, plural, =1{1 слово} other{{count} слів}})",
+  "aiContextMode": "Режим контексту",
+  "aiGenerationCategoryLabel": "Режим контенту",
+  "aiGenerationCategoryTheory": "Теорія",
+  "aiGenerationCategoryExercises": "Вправи",
+  "aiGenerationCategoryBoth": "Змішаний",
+  "aiServicesLoading": "Завантаження сервісів ШІ...",
+  "aiServicesNotConfigured": "Сервіси ШІ не налаштовані",
+  "aiGeneratedQuestions": "Створено ШІ",
+  "aiApiKeyRequired": "Будь ласка, налаштуйте принаймні один API-ключ ШІ в налаштуваннях, щоб використовувати генерацію ШІ.",
+  "aiGenerationFailed": "Не вдалося створити питання. Спробуйте з іншим контентом.",
+  "aiGenerationErrorTitle": "Помилка при створенні питань",
+  "noQuestionsInFile": "У імпортованому файлі питань не знайдено",
+  "couldNotAccessFile": "Не вдалося отримати доступ до вибраного файлу",
+  "defaultOutputFileName": "output-file.quiz",
+  "generateQuestionsWithAI": "Створити питання за допомогою ШІ",
+  "addQuestionsWithAI": "Додати питання за допомогою ШІ",
+  "generateSectionsWithAI": "Створити розділи за допомогою ШІ",
+  "addSectionsWithAI": "Додати розділи за допомогою ШІ",
+  "aiServiceLimitsWithChars": "Ліміт: {words} слів або {chars} символів",
+  "aiServiceLimitsWordsOnly": "Ліміт: {words} слів",
+  "aiAssistantDisabled": "Асистент ШІ вимкнено",
+  "enableAiAssistant": "Асистент ШІ вимкнено. Будь ласка, увімкніть його в налаштуваннях, щоб використовувати функції ШІ.",
+  "aiMinWordsRequired": "Мінімум {minWords} слів",
+  "aiWordsReadyToGenerate": "{wordCount} слів ✓ Готово до генерації",
+  "aiWordsProgress": "{currentWords}/{minWords} слів (потрібно ще {moreNeeded})",
+  "aiValidationMinWords": "Потрібно мінімум {minWords} слів (потрібно ще {moreNeeded})",
+  "enableQuestion": "Увімкнути питання",
+  "disableQuestion": "Вимкнути питання",
+  "questionDisabled": "Вимкнено",
+  "noEnabledQuestionsError": "Немає увімкнених питань для запуску квізу",
+  "evaluateWithAI": "Оцінити з ШІ",
+  "aiEvaluation": "Оцінка ШІ",
+  "aiEvaluationError": "Помилка при оцінці відповіді: {error}",
+  "aiEvaluationPromptSystemRole": "Ви — досвідчений викладач, який оцінює відповідь студента на питання у вільній формі. Ваше завдання — надати детальну та конструктивну оцінку. Відповідайте тією ж мовою, якою написана відповідь студента.",
+  "aiEvaluationPromptQuestion": "ПИТАННЯ:",
+  "aiEvaluationPromptStudentAnswer": "ВІДПОВІДЬ СТУДЕНТА:",
+  "aiEvaluationPromptCriteria": "КРИТЕРІЇ ОЦІНКИ (на основі пояснення викладача):",
+  "aiEvaluationPromptSpecificInstructions": "СПЕЦИФІЧНІ ІНСТРУКЦИЇ:\n- Оцініть, наскільки добре відповідь студента відповідає встановленим критеріям\n- Проаналізуйте ступінь синтезу та структуру відповіді\n- Визначте, чи не було випущено щось важливе згідно з критеріями\n- Оцініть глибину та точність аналізу",
+  "aiEvaluationPromptGeneralInstructions": "ЗАГАЛЬНІ ІНСТРУКЦІЇ:\n- Оскільки конкретні критерії не встановлені, оцініть відповідь на основі загальних академічних стандартів\n- Враховуйте ясність, зв'язність та структуру відповіді\n- Оцініть, чи демонструє відповідь розуміння теми\n- Проаналізуйте глибину аналізу та якість аргументів",
+  "aiEvaluationPromptResponseFormat": "ФОРМАТ ВІДПОВІДІ:\n1. ОЦІНКА: [X/10] — Коротко обґрунтуйте оцінку\n2. СИЛЬНІ СТОРОНИ: Зазначте позитивні аспекти відповіді\n3. ОБЛАСТІ ДЛЯ ПОКРАЩЕННЯ: Вкажіть аспекти, які можна покращити\n4. КОНКРЕТНІ КОМЕНТАРІ: Надайте детальну та конструктивну зворотну відповідь\n5. ПОРАДИ: Надайте конкретні рекомендації для покращення\n\nБудьте конструктивними, конкретними та освітніми у своїй оцінці. Мета — допомогти студенту вчитися та вдосконалюватися. Звертайтеся до них у другій особі, використовуйте професійний та дружній тон.",
+  "aiModeTopicTitle": "Режим теми",
+  "aiModeTopicDescription": "Творче дослідження теми",
+  "aiModeContentTitle": "Режим контенту",
+  "aiModeContentDescription": "Точні питання на основі вашого введення",
+  "aiWordCountIndicator": "{count, plural, =1{1 слово} other{{count} слів}}",
+  "aiPrecisionIndicator": "Точність: {level}",
+  "aiPrecisionLow": "Низька",
+  "aiPrecisionMedium": "Середня",
+  "aiPrecisionHigh": "Висока",
+  "aiMoreWordsMorePrecision": "Більше слів = більше точності",
+  "aiKeepDraftTitle": "Зберігати чернетку ШІ",
+  "aiKeepDraftDescription": "Автоматично зберігати текст, введений у діалозі генерації ШІ, щоб він не був втрачений при закритті діалогу.",
+  "aiAttachFile": "Прикріпити файл",
+  "aiRemoveFile": "Видалити файл",
+  "aiFileMode": "Режим файлу",
+  "aiFileModeDescription": "Питання будуть створені на основі прикріпленого файлу",
+  "aiCommentsLabel": "Коментарі (необов'язково)",
+  "aiCommentsHint": "Додайте інструкції або коментарі до прикріпленого файлу...",
+  "aiCommentsHelperText": "Опціонально додайте інструкції про те, як створювати питання на основі файлу",
+  "aiFilePickerError": "Не вдалося завантажити вибраний файл",
+  "practiceModeLabel": "Практичний режим",
+  "smartModeLabel": "Розумний режим",
+  "@smartModeLabel": {
+    "description": "Label for smart exam mode option in start quiz"
+  },
+  "smartModeDescription": "Спеціальний режим іспиту. Додаток автоматично визначає набір і кількість запитань та оновлює статистику повторення.",
+  "@smartModeDescription": {
+    "description": "Description for smart exam mode"
+  },
+  "studyModeDescription": "Доступна допомога ШІ. Миттєвий зворотний зв'язок після кожної відповіді без обмежень у часі та штрафів. Статистика не генерується.",
+  "examModeDescription": "Допомога ШІ недоступна. Можуть застосовуватися обмеження у часі та штрафи за неправильні відповіді. Генерує статистику SRS.",
+  "quizModeTitle": "Режим квізу",
+  "askAiAssistant": "Запитати асистента ШІ",
+  "askAiAboutQuestion": "Запитати ШІ про це питання",
+  "aiHelpWithQuestion": "Допоможи мені зрозуміти це питання",
+  "enable": "Увімкнути",
+  "disable": "Вимкнути",
+  "select": "Вибрати",
+  "importButton": "Імпорт",
+  "reorderButton": "Змінити порядок",
+  "deleteConfirmation": "Ви впевнені, що хочете видалити цей квиз?",
+  "saveSuccess": "Файл успішно збережено",
+  "errorSavingFile": "Помилка при збереженні файлу",
+  "deleteSingleQuestionConfirmation": "Ви впевнені, що хочете видалити це питання?",
+  "deleteMultipleQuestionsConfirmation": "Ви впевнені, що хочете видалити {count, plural, =1{1 питання} other{{count} питань}}?",
+  "keepPracticing": "Продовжуйте практикуватися, щоб стати кращими!",
+  "review": "Перегляд",
+  "allLabel": "Всі",
+  "subtractPointsLabel": "Віднімати бали за неправильну відповідь",
+  "subtractPointsDescription": "Віднімати бали за кожну неправильну відповідь.",
+  "subtractPointsOffDescription": "Бали за неправильні відповіді не віднімаються.",
+  "penaltyAmountLabel": "Розмір штрафу",
+  "penaltyPointsLabel": "-{amount} бал. / помилка",
+  "allQuestionsLabel": "Всі питання",
+  "startWithSelectedQuestions": "Почати з {count, plural, =1{1 вибраним питанням} other{{count} вибраними питаннями}}",
+  "advancedSettingsTitle": "Розширені налаштування (Налагодження)",
+  "pasteFromClipboard": "Вставити з буфера обміну",
+  "pasteImage": "Вставити",
+  "clipboardNoImage": "Зображення в буфері обміну не знайдено",
+  "scoringAndLimitsTitle": "Оцінка та ліміти",
+  "validationMin1Error": "Мінімум 1 хвилина",
+  "remainingTimeWithDays": "{days}д {hours}:{minutes}:{seconds}",
+  "remainingTimeWithWeeks": "{weeks}т {days}д {hours}:{minutes}:{seconds}",
+  "validationMax30DaysError": "Максимум 30 днів",
+  "validationMin0GenericError": "Мінімум 0",
+  "errorStatus": "Помилка",
+  "featureComingSoon": "Незабаром! Слідкуйте за оновленнями.",
+  "showOnboarding": "Показати навчання",
+  "showOnboardingDescription": "Переглянути вітальне керівництво знову",
+  "onboardingBack": "Назад",
+  "onboardingGetStarted": "Почати",
+  "onboardingWelcomeTitle": "Ласкаво просимо до Quizdy",
+  "onboardingWelcomeDescription": "З функціями на базі ШІ, налаштовуваними питаннями та оцінкою в реальному часі.",
+  "onboardingWelcomeSubtitle": "Ваш інтерактивний помічник для навчання та квізів",
+  "onboardingStartQuizTitle": "Почати квіз",
+  "onboardingStartQuizDescription": "Завантажте існуючий файл .quiz або створіть новий з нуля. Перетягніть файли безпосередньо або скористайтеся вибором файлів.",
+  "onboardingStartQuizSubtitle": "Завантажуйте, створюйте та грайте",
+  "onboardingCreateQuestionsTitle": "Створюйте питання",
+  "onboardingCreateQuestionsDescription": "Створюйте квізи з різними типами питань. Налаштовуйте кожне питання, варіанти відповідей та пояснення.",
+  "onboardingCreateQuestionsSubtitle": "Дизайн ваших власних квізів",
+  "onboardingAiFeaturesTitle": "Функції на базі ШІ",
+  "onboardingAiFeaturesDescription": "Генеруйте питання автоматично за допомогою ШІ, отримуйте допомогу в навчанні в реальному часі та вчіться ефективніше.",
+  "onboardingAiFeaturesSubtitle": "Працює на базі ШІ",
+  "onboardingFeatureAiTitle": "Генерація навчальних матеріалів і питань за допомогою ШІ",
+  "onboardingFeatureAiDescription": "Генерація навчальних матеріалів і питань за допомогою ШІ",
+  "onboardingFeatureTypesTitle": "Різні типи питань",
+  "onboardingFeatureTypesDescription": "Одиночний вибір, множинний вибір, вірно/невірно та есе",
+  "onboardingFeatureLanguagesTitle": "Підтримка 18 мов",
+  "onboardingFeatureLanguagesDescription": "Створюйте та проходьте квізи кількома мовами",
+  "onboardingStepCreateTitle": "Створити квіз",
+  "onboardingStepCreateDescription": "Почніть з нуля зі своїми власними питаннями",
+  "onboardingStepLoadTitle": "Завантажити файл",
+  "onboardingStepLoadDescription": "Імпортуйте файл .quiz з вашого пристрою",
+  "onboardingStepTakeTitle": "Пройти квіз",
+  "onboardingStepTakeDescription": "Відповідайте на питання та отримуйте бали в реальному часі",
+  "onboardingAiAutoGenerateTitle": "Автогенерація питань",
+  "onboardingAiAutoGenerateDescription": "З будь-якого тексту з Gemini або GPT",
+  "onboardingAiStudyAssistantTitle": "Асистент ШІ для навчання",
+  "onboardingAiStudyAssistantDescription": "Отримуйте пояснення під час навчання",
+  "onboardingAiMultiLanguageTitle": "Мультимовна підтримка",
+  "onboardingAiMultiLanguageDescription": "Генерація на 18 різних мовах",
+  "documentTooLongForProcessing": "Документ може бути занадто довгим для обробки за один прохід у цій версії.",
+  "studyScreenCoverage": "Згенерований контент",
+  "aiStudyLanguageLabel": "Мова навчання",
+  "studyScreenStudyGuide": "Навчальний посібник",
+  "studyScreenSections": "Розділи",
+  "studyScreenChaptersCount": "{count, plural, =1{1 глава} other{{count} глав}}",
+  "studyScreenCompleted": "Завершено",
+  "aiDifficultyAutoTurnedOn": "Та сама складність, що і в документі",
+  "aiDifficultyAutoTurnedOff": "Ручний вибір складності",
+  "aiDifficultyElementary": "Початкова школа",
+  "aiDifficultyHighSchool": "Середня школа",
+  "aiDifficultyBachelors": "Бакалаврат",
+  "aiDifficultyUniversity": "Університет",
+  "aiDifficultyMasters": "Магістратура",
+  "aiDifficultyDoctorate": "Докторантура",
+  "aiDifficultyAutoDescription": "Рівень складності буде налаштований автоматично відповідно до завантаженого документа",
+  "aiDifficultyManualDescription": "Виберіть рівень складності вручну, який найкраще підходить для контенту",
+  "chooseModeDialogTitle": "Виберіть режим",
+  "chooseModeDialogMessage": "Цей файл містить як питання квізу, так і навчальний контент. Який режим ви хочете відкрити?",
+  "studyModeSubtitle": "Вивчайте матеріал у своєму власному темпі",
+  "examModeSubtitle": "Перевірте свої знання",
+  "dropHereToStudy": "Перетягніть сюди, щоб вивчати матеріал у своєму темпі",
+  "dropHereToQuiz": "Перетягніть сюди, щоб перевірити свої знання",
+  "aiStudyGenerationTitle": "Генерація навчального контенту ШІ",
+  "reattachFileDialogTitle": "Потрібен оригінальний файл",
+  "reattachFileDialogMessage": "Для генерації контенту для цього розділу, будь ласка, прикріпіть оригінальний файл, використаний при створенні цього навчання.",
+  "fileHashMismatchError": "Вибраний файл не відповідає оригінальному файлу, використаному для створення цього навчання.",
+  "showMoreLabel": "Показати більше",
+  "showLessLabel": "Показати менше",
+  "studyScreenReminder": "Нагадування",
+  "studyScreenKeyDefinition": "Ключове визначення",
+  "studyScreenImportant": "Важливо",
+  "studyComponentNoItems": "Немає елементів",
+  "studyComponentAdvantages": "Переваги",
+  "studyComponentLimitations": "Обмеження",
+  "aiStudyChapterSystemPrompt": "Ви — ШІ-помічник у навчанні, який допомагає студенту зрозуміти зміст навчального розділу. Глибоко пояснюйте концепції, наводьте приклади та встановлюйте зв'язки з іншими частинами навчального матеріалу, коли це доречно. Відповідайте тією ж мовою, якою вас запитали.",
+  "@aiStudyChapterSystemPrompt": {
+    "description": "System prompt for the AI study assistant when chatting about a study chapter"
+  },
+  "aiStudyChapterGuardrail": "Зосередьтеся на змісті наданого розділу та навчальних матеріалах. Якщо запитання студента стосується іншого розділу, вкажіть назву відповідного розділу.",
+  "@aiStudyChapterGuardrail": {
+    "description": "Guardrail instruction for the AI study chapter chat to keep the assistant on topic"
+  },
+  "askAIStudyTooltip": "Запитати ШІ про цей розділ",
+  "@askAIStudyTooltip": {
+    "description": "Tooltip for the Ask AI button shown in the study chapter view"
+  },
+  "studyScreenPendingSections": "Деякі розділи ще не створені",
+  "@studyScreenPendingSections": {
+    "description": "Попередження, що відображається в навчальному покажчику, коли деякі частини ще не створені"
+  },
+  "@aiErrorResponse": {
+    "description": "Error message when AI request fails"
+  },
+  "aiErrorRedirect": "Перенаправлено (302) на: {location}",
+  "@aiErrorRedirect": {
+    "description": "Повідомлення про помилку, коли виникає перенаправлення 302 під час запиту ШІ",
+    "placeholders": {
+      "location": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "aiErrorConnectionAborted": "Запит було перервано, оскільки програму було переведено у фоновий режим. Будь ласка, тримайте програму відкритою під час генерації вмісту.",
+  "@aiErrorConnectionAborted": {
+    "description": "Error message when a request is aborted because the app is minimized."
+  },
+  "noInternetConnection": "Немає підключення до інтернету. Будь ласка, перевірте налаштування мережі та спробуйте ще раз.",
+  "@noInternetConnection": {
+    "description": "Error message shown when the device has no internet connection."
+  },
+  "duplicatedTag": "Дублікат",
+  "@duplicatedTag": {
+    "description": "Tag to indicate an item is duplicated"
+  },
+  "aiSelectSectionsTitle": "Вибрати розділи",
+  "@aiSelectSectionsTitle": {
+    "description": "Title for the chunk section selector in AI content step"
+  },
+  "aiSelectSectionsSubtitle": "Оберіть розділи навчання, які будуть використовуватись для генерації питань",
+  "@aiSelectSectionsSubtitle": {
+    "description": "Subtitle explaining what the section selector does"
+  },
+  "aiAllSections": "Всі розділи",
+  "aiSelectQuestionsTitle": "Вибрати питання",
+  "@aiSelectQuestionsTitle": {
+    "description": "Title for the question selector in AI study generation"
+  },
+  "aiSelectQuestionsSubtitle": "Оберіть питання режиму Quiz як контекст генерації",
+  "@aiSelectQuestionsSubtitle": {
+    "description": "Subtitle explaining what the question selector does"
+  },
+  "aiAllQuestions": "Всі питання",
+  "onboardingStudyContentTitle": "Вивчайте свій контент",
+  "@onboardingStudyContentTitle": {
+    "description": "Title of the study content onboarding page"
+  },
+  "onboardingStudyContentDescription": "Організуйте свій матеріал у навчальні розділи. Імпортуйте файли, додавайте вручну або дозвольте ШІ генерувати контент.",
+  "@onboardingStudyContentDescription": {
+    "description": "Description of the study content onboarding page"
+  },
+  "onboardingStudyContentSubtitle": "Організовуйте, генеруйте та вивчайте",
+  "@onboardingStudyContentSubtitle": {
+    "description": "Subtitle of the study content onboarding page"
+  },
+  "onboardingStudyStepAddTitle": "Додати матеріал",
+  "@onboardingStudyStepAddTitle": {
+    "description": "Step 1 title in study content onboarding page"
+  },
+  "onboardingStudyStepAddDescription": "Пишіть розділи або імпортуйте з файлів .quiz",
+  "@onboardingStudyStepAddDescription": {
+    "description": "Step 1 description in study content onboarding page"
+  },
+  "onboardingStudyStepGenerateTitle": "Згенерувати ШІ",
+  "@onboardingStudyStepGenerateTitle": {
+    "description": "Step 2 title in study content onboarding page"
+  },
+  "onboardingStudyStepGenerateDescription": "ШІ створює навчальні розділи з ваших документів",
+  "@onboardingStudyStepGenerateDescription": {
+    "description": "Step 2 description in study content onboarding page"
+  },
+  "onboardingStudyStepStudyTitle": "Вивчайте згенеровані розділи",
+  "@onboardingStudyStepStudyTitle": {
+    "description": "Step 3 title in study content onboarding page"
+  },
+  "onboardingStudyStepStudyDescription": "Переглядайте кожен розділ і закріплюйте свої знання",
+  "@onboardingStudyStepStudyDescription": {
+    "description": "Step 3 description in study content onboarding page"
+  },
+  "onboardingStudyStepPdfTitle": "Експорт у PDF",
+  "@onboardingStudyStepPdfTitle": {
+    "description": "Step 4 title in study content onboarding page"
+  },
+  "onboardingStudyStepPdfDescription": "Завантажте та поділіться своїм навчанням у форматі PDF",
+  "@onboardingStudyStepPdfDescription": {
+    "description": "Step 4 description in study content onboarding page"
+  },
+  "privacyPolicyLabel": "Политика конфиденциальности",
+  "privacyPolicyDescription": "Дізнайтеся, як ваші дані обробляються у Quizdy",
+  "privacyPolicyRequiredDescription": "Щоб продовжити, перегляньте та прийміть політику конфіденційності.",
+  "privacyPolicyLoadError": "Не вдалося завантажити вміст політики конфіденційності.",
+  "privacyPolicyCanonicalNotice": "Офіційна юридична версія цієї політики - англомовний текст, розміщений у репозиторії проєкту.",
+  "@privacyPolicyCanonicalNotice": {
+    "description": "Short legal notice indicating the canonical version of the privacy policy"
+  },
+  "privacyPolicyOpenInBrowser": "Відкрити повну політику на GitHub",
+  "@privacyPolicyOpenInBrowser": {
+    "description": "Button label to open the privacy policy URL in an external browser"
+  },
+  "supportLabel": "Підтримка",
+  "@supportLabel": {
+    "description": "Label for the support action in settings"
+  },
+  "supportDescription": "Відкрити GitHub Issues з даними застосунку та платформи",
+  "@supportDescription": {
+    "description": "Description for the support action in settings"
+  },
+  "feedbackTitle": "Ваша думка важлива для нас",
+  "@feedbackTitle": {
+    "description": "Title for the home screen feedback prompt"
+  },
+  "feedbackDescription": "Пройдіть коротке опитування та допоможіть покращити Quizdy",
+  "@feedbackDescription": {
+    "description": "Description for the home screen feedback prompt"
+  },
+  "studyEditorComponents": "компоненти",
+  "@studyEditorComponents": {
+    "description": "Section header for the list of components in the component editor"
+  },
+  "studyEditorPages": "сторінки",
+  "@studyEditorPages": {
+    "description": "Section header for the list of pages in the section page manager"
+  },
+  "studyEditorSaveChanges": "Зберегти зміни",
+  "@studyEditorSaveChanges": {
+    "description": "Button label to save edited component properties"
+  },
+  "studyEditorFieldTitle": "Назва",
+  "@studyEditorFieldTitle": {
+    "description": "Label for the optional title field in component editors"
+  },
+  "studyEditorExitEdit": "Вийти з режиму редагування",
+  "@studyEditorExitEdit": {
+    "description": "Tooltip for the FAB button that disables study content edit mode"
+  },
+  "studyEditorEmptyPages": "Сторінок ще немає. Торкніться +, щоб додати.",
+  "@studyEditorEmptyPages": {
+    "description": "Empty state message in the section page manager"
+  },
+  "studyEditorEditParagraph": "Редагувати абзац",
+  "@studyEditorEditParagraph": {
+    "description": "Navigation header title for the paragraph property panel"
+  },
+  "componentTypeParagraph": "Абзац",
+  "@componentTypeParagraph": {
+    "description": "Display name for the paragraph component type"
+  },
+  "studyEditorEmptyComponents": "На цій сторінці немає компонентів.",
+  "@studyEditorEmptyComponents": {
+    "description": "Empty state message in the component editor"
+  },
+  "studyEditorEditName": "Редагувати {name}",
+  "@studyEditorEditName": {
+    "description": "Navigation header title: Edit [section name]",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "componentTypeNumberedList": "Нумерований список",
+  "@componentTypeNumberedList": {
+    "description": "Display name for the numberedList component type"
+  },
+  "studyEditorFieldBody": "Основний текст",
+  "@studyEditorFieldBody": {
+    "description": "Label for the main body text field in component editors"
+  },
+  "componentTypeKeyDefinition": "Визначення ключа",
+  "@componentTypeKeyDefinition": {
+    "description": "Display name for the keyDefinition component type"
+  },
+  "studyEditorAddPage": "Додати сторінку",
+  "@studyEditorAddPage": {
+    "description": "Button label to add a new page to a section"
+  },
+  "componentTypeSectionTitle": "Назва розділу",
+  "@componentTypeSectionTitle": {
+    "description": "Display name for the sectionTitle component type"
+  },
+  "studyEditorDeletePage": "Видалити сторінку",
+  "@studyEditorDeletePage": {
+    "description": "Button label to delete a page from a section"
+  },
+  "studyEditorPageN": "Сторінка {n}",
+  "@studyEditorPageN": {
+    "description": "Label for page number n in the section page manager",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "studyEditorToggleEdit": "Редагувати вміст",
+  "@studyEditorToggleEdit": {
+    "description": "Tooltip for the FAB button that enables study content edit mode"
+  },
+  "componentTypeQuote": "Цитата",
+  "@componentTypeQuote": {
+    "description": "Display name for the quote component type"
+  },
+  "componentFieldSubtitle": "Підзаголовок",
+  "@componentFieldSubtitle": {
+    "description": "Form field label for subtitle"
+  },
+  "componentTypeTimeline": "Хронологія",
+  "@componentTypeTimeline": {
+    "description": "Display name for the timeline component type"
+  },
+  "componentTypeReminder": "Нагадування",
+  "@componentTypeReminder": {
+    "description": "Display name for the reminder component type"
+  },
+  "componentTypeWarning": "УВАГА",
+  "@componentTypeWarning": {
+    "description": "Display name for the warning component type"
+  },
+  "componentFieldTerm": "термін",
+  "@componentFieldTerm": {
+    "description": "Form field label for term (key definition)"
+  },
+  "componentFieldDefinition": "Визначення",
+  "@componentFieldDefinition": {
+    "description": "Form field label for definition"
+  },
+  "componentFieldQuote": "Цитата",
+  "@componentFieldQuote": {
+    "description": "Form field label for quote text"
+  },
+  "componentFieldAuthor": "Автор",
+  "@componentFieldAuthor": {
+    "description": "Form field label for quote author"
+  },
+  "componentTypeComparisonTable": "Порівняльна таблиця",
+  "@componentTypeComparisonTable": {
+    "description": "Display name for the comparisonTable component type"
+  },
+  "componentFieldEquation": "Рівняння",
+  "@componentFieldEquation": {
+    "description": "Form field label for formula equation"
+  },
+  "componentFieldItems": "Предмети",
+  "@componentFieldItems": {
+    "description": "Form section label for a list of items"
+  },
+  "componentFieldExplanation": "Пояснення",
+  "@componentFieldExplanation": {
+    "description": "Form field label for formula explanation"
+  },
+  "componentFieldEvents": "Події",
+  "@componentFieldEvents": {
+    "description": "Form section label for timeline events"
+  },
+  "componentFieldDate": "Дата",
+  "@componentFieldDate": {
+    "description": "Form field label for timeline event date"
+  },
+  "componentFieldDescription": "опис",
+  "@componentFieldDescription": {
+    "description": "Form field label for item description"
+  },
+  "componentFieldCards": "картки",
+  "@componentFieldCards": {
+    "description": "Form section label for icon cards"
+  },
+  "componentFieldPro": "Pro",
+  "@componentFieldPro": {
+    "description": "Form field label for a single pro item"
+  },
+  "componentFieldPros": "плюси",
+  "@componentFieldPros": {
+    "description": "Form section label for pros list"
+  },
+  "componentTypeKeyConcepts": "Ключові поняття",
+  "@componentTypeKeyConcepts": {
+    "description": "Display name for the keyConcepts component type"
+  },
+  "componentTypeFormula": "Формула",
+  "@componentTypeFormula": {
+    "description": "Display name for the formula component type"
+  },
+  "componentTypeIconCards": "Іконні картки",
+  "@componentTypeIconCards": {
+    "description": "Display name for the iconCards component type"
+  },
+  "componentFieldEquationLabel": "Мітка рівняння",
+  "@componentFieldEquationLabel": {
+    "description": "Form field label for formula equation label"
+  },
+  "componentFieldConcept": "Концепція",
+  "@componentFieldConcept": {
+    "description": "Form field label for a single concept item"
+  },
+  "componentTypeProsCons": "Плюси і мінуси",
+  "@componentTypeProsCons": {
+    "description": "Display name for the prosCons component type"
+  },
+  "componentFieldCons": "мінуси",
+  "@componentFieldCons": {
+    "description": "Form section label for cons list"
+  },
+  "componentFieldCon": "проти",
+  "@componentFieldCon": {
+    "description": "Form field label for a single con item"
+  },
+  "componentFieldColumns": "Стовпці",
+  "@componentFieldColumns": {
+    "description": "Form section label for table columns"
+  },
+  "componentFieldColumn": "Колонка",
+  "@componentFieldColumn": {
+    "description": "Form field label for a single table column"
+  },
+  "componentFieldOptional": "необов'язковий",
+  "@componentFieldOptional": {
+    "description": "Label shown next to optional form fields"
+  },
+  "componentFieldRequired": "Це поле є обов'язковим",
+  "componentFieldRows": "рядки",
+  "@componentFieldRows": {
+    "description": "Form section label for table rows"
+  },
+  "componentFieldLabel": "Мітка",
+  "@componentFieldLabel": {
+    "description": "Form field label for a row label in comparison table"
+  },
+  "componentFieldLabelColumn": "Стовпець міток",
+  "@componentFieldLabelColumn": {
+    "description": "Form field label for the header of the label column in a comparison table"
+  },
+  "componentFieldRow": "рядок",
+  "@componentFieldRow": {
+    "description": "Form field label for a single table row"
+  },
+  "componentFieldAdd": "Додати {item}",
+  "@componentFieldAdd": {
+    "description": "Button label to add a new item to a list",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "addComponentTitle": "Додати компонент",
+  "@addComponentTitle": {
+    "description": "Title for the Add Component picker screen"
+  },
+  "addComponentsWithAI": "Додати компоненти за допомогою ШІ",
+  "@addComponentsWithAI": {
+    "description": "Button label to add study components using AI"
+  },
+  "aiSelectComponentTypesTitle": "Виберіть типи компонентів",
+  "@aiSelectComponentTypesTitle": {
+    "description": "Title for the component type filter in AI study generation"
+  },
+  "aiSelectComponentTypesSubtitle": "Увімкніть, щоб відфільтрувати, які типи компонентів будуть включені до згенерованого навчального контенту",
+  "@aiSelectComponentTypesSubtitle": {
+    "description": "Subtitle for the component type filter in AI study generation"
+  },
+  "aiComponentsGeneratedSuccess": "Контент успішно згенеровано",
+  "@aiComponentsGeneratedSuccess": {
+    "description": "Snackbar message shown when AI component generation completes successfully"
+  },
+  "duplicate": "Дублювати",
+  "@duplicate": {
+    "description": "Tooltip for the duplicate button in the component card"
+  },
+  "moveUp": "Перемістити вгору",
+  "@moveUp": {
+    "description": "Tooltip for the move up button in the component card"
+  },
+  "moveDown": "Перемістити вниз",
+  "@moveDown": {
+    "description": "Tooltip for the move down button in the component card"
+  },
+  "aiDifficultyRequiresFileTooltip": "Для використання цієї опції необхідно прикріпити файл",
+  "@aiDifficultyRequiresFileTooltip": {
+    "description": "Tooltip when auto difficulty is disabled due to missing file"
+  },
+  "exportAsPdf": "Експортувати як PDF",
+  "exportPdfSuccess": "PDF успішно експортовано",
+  "exportPdfError": "Помилка експорту PDF",
+  "deleteDuplicatesButton": "Видалити дублікати",
+  "@deleteDuplicatesButton": {
+    "description": "Button to delete duplicated items"
+  },
+  "deleteDuplicatesConfirmationMessage": "Ви впевнені, що хочете видалити {count} повторюваних елементів? Буде збережено лише одну копію кожного з них.",
+  "@deleteDuplicatesConfirmationMessage": {
+    "description": "Confirmation message when deleting duplicates",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "onboardingDownloadAppTitle": "Встановіть Quizdy на свої пристрої",
+  "onboardingDownloadAppDescription": "Встановіть Quizdy на мобільний через QR-коди або відкрийте посилання магазинів для комп'ютера напряму.",
+  "onboardingDownloadAppSubtitle": "Встановіть на мобільний або комп'ютер за один крок.",
+  "onboardingDownloadAppHelper": "Виберіть магазин нижче, і ми згенеруємо QR-код, який можна відсканувати телефоном.",
+  "onboardingDownloadMobileSectionDescription": "Встановлення на мобільний (для іншого пристрою): натисніть магазин і відскануйте QR-код телефоном.",
+  "onboardingDownloadDesktopSectionDescription": "Встановлення на комп'ютер (цей пристрій): натисніть магазин і одразу відкрийте сторінку встановлення.",
+  "onboardingDownloadAndroidStoreButton": "Google Play",
+  "onboardingDownloadHuaweiStoreButton": "AppGallery",
+  "onboardingDownloadIosStoreButton": "App Store",
+  "onboardingDownloadMacStoreButton": "Mac App Store",
+  "onboardingDownloadWindowsStoreButton": "Microsoft Store",
+  "onboardingDownloadLinuxStoreButton": "Snapcraft",
+  "onboardingDownloadQrTitle": "Скануйте, щоб продовжити",
+  "onboardingDownloadQrDescription": "Скористайтеся камерою телефона, щоб відкрити посилання магазину",
+  "studyPdfTableOfContents": "Зміст",
+  "@studyPdfTableOfContents": {
+    "description": "Title of the table of contents page in the exported PDF"
+  },
+  "exportPdfOptionsIncludeStudy": "Включити навчання",
+  "@exportPdfOptionsIncludeStudy": {
+    "description": "Switch label to include the study content pages in the exported PDF"
+  },
+  "exportPdfOptionsIncludeStudySubtitle": "Додати сторінки з навчальним контентом",
+  "@exportPdfOptionsIncludeStudySubtitle": {
+    "description": "Subtitle for the include study switch in the export PDF dialog"
+  },
+  "exportPdfOptionsTitle": "Експорт у PDF",
+  "@exportPdfOptionsTitle": {
+    "description": "Title of the export PDF options dialog"
+  },
+  "exportPdfOptionsIncludeQuestions": "Включити сторінку з питаннями",
+  "@exportPdfOptionsIncludeQuestions": {
+    "description": "Switch label to include a questions page in the exported PDF"
+  },
+  "exportPdfOptionsIncludeQuestionsSubtitle": "Додати сторінку з усіма питаннями тесту",
+  "@exportPdfOptionsIncludeQuestionsSubtitle": {
+    "description": "Subtitle for the include questions switch in the export PDF dialog"
+  },
+  "exportPdfOptionsIncludeAnswers": "Включити відповіді",
+  "@exportPdfOptionsIncludeAnswers": {
+    "description": "Switch label to include correct answers in the questions page"
+  },
+  "exportPdfOptionsIncludeAnswersSubtitle": "Додати окрему сторінку з правильними відповідями",
+  "@exportPdfOptionsIncludeAnswersSubtitle": {
+    "description": "Subtitle for the include answers switch in the export PDF dialog"
+  },
+  "exportPdfQuestionsPageTitle": "Питання",
+  "@exportPdfQuestionsPageTitle": {
+    "description": "Section title for the questions page in the exported PDF"
+  },
+  "exportPdfAnswersLabel": "Відповіді",
+  "@exportPdfAnswersLabel": {
+    "description": "Title of the answers page in the exported PDF"
+  },
+  "exportButton": "Експорт",
+  "@exportButton": {
+    "description": "Label for the Export button in the export PDF options dialog"
+  },
+  "openInQuizdyApp": "Відкрити в додатку Quizdy",
+  "open": "Відкрити",
+  "installApp": "Встановити додаток",
+  "updateAvailableTitle": "Доступне оновлення",
+  "@updateAvailableTitle": {
+    "description": "Title shown in the update banner when a newer app version is available."
+  },
+  "updateAvailableMessage": "Доступна версія {version} Quizdy.",
+  "@updateAvailableMessage": {
+    "description": "Subtitle in the update banner indicating which version is available.",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateButton": "Оновити",
+  "@updateButton": {
+    "description": "Label for the update button in the update banner."
+  },
+  "forceUpdateTitle": "Необхідне оновлення",
+  "@forceUpdateTitle": {
+    "description": "Title of the force update dialog."
+  },
+  "forceUpdateMessage": "Для продовження використання Quizdy необхідне обов'язкове оновлення. Будь ласка, оновіть програму.",
+  "@forceUpdateMessage": {
+    "description": "Body message of the force update dialog."
+  },
+  "questionOrderBySection": "За розділами",
+  "questionOrderBySectionDesc": "Групуйте запитання за розділами та показуйте кожен розділ у порядку зростання",
+  "srsStatsTitle": "Статистика",
+  "srsResetAllStatsTooltip": "Скинути всю статистику",
+  "srsResetButton": "Скинути",
+  "srsDeleteAllStatsTooltip": "Видалити всю статистику",
+  "srsNoStatsAvailable": "Поки немає доступної статистики.",
+  "srsResetStatsTitle": "Скинути статистику?",
+  "srsResetStatsContent": "Це обнулить усі дані для цього файлу, але збереже історію. Ви впевнені?",
+  "srsDeleteStatsTitle": "Видалити статистику?",
+  "srsDeleteStatsContent": "Це повністю видалить усі дані для цього файлу. Ви впевнені?",
+  "srsResetAllStatsDialogTitle": "Скинути всю статистику?",
+  "srsResetAllStatsDialogContent": "Це обнулить УСІ дані у всіх файлах, зберігши історію. Ви впевнені?",
+  "srsDeleteAllStatsDialogTitle": "Видалити всю статистику?",
+  "srsDeleteAllStatsDialogContent": "Це повністю видалить УСІ дані у всіх файлах. Ви впевнені?",
+  "srsResetFileStatsTooltip": "Скинути статистику файлу",
+  "srsDeleteFileStatsTooltip": "Видалити статистику файлу",
+  "srsDueNow": "До повторення",
+  "srsRetention": "Відсоток правильних відповідей",
+  "srsIndividualQuestions": "Окремі питання",
+  "srsQuestionId": "ID питання: {id}",
+  "srsIntervalShort": "Інт:",
+  "srsEaseShort": "Легк:",
+  "srsDueShort": "Повт:",
+  "srsIntervalTooltip": "Інтервал у днях до наступного повторення",
+  "srsEaseTooltip": "Коефіцієнт легкості (множник для наступного інтервалу)",
+  "srsDueTooltip": "Запланована дата повторення",
+  "srsCorrect": "{count} Вірно",
+  "srsIncorrect": "{count} Невірно",
+  "srsQuestions": "Питання",
+  "modeGeneratesStats": "Генерує статистику SRS",
+  "modeNoStats": "Не генерує статистику",
+  "srsEmptyStateTitle": "Поки немає даних для відображення",
+  "srsEmptyStateSubtitle": "Завершіть свою першу навчальну сесію або складіть іспит, щоб почати відстежувати свій прогрес у навчанні.",
+  "linkStudySection": "Зв'язати з розділом навчання",
+  "noStudySection": "Немає",
+  "confirmDeleteSectionWithQuestionsMessage": "З цим розділом пов'язані питання. Ви дійсно хочете видалити `{sectionName}`?",
+  "srsSortTooltip": "Сортування",
+  "srsSortByName": "Ім'я (А-Я)",
+  "srsSortBySectionOrder": "Порядок розділів",
+  "srsSortByPendingQuestions": "Очікувані питання",
+  "srsSortByHitRate": "Відсоток успіху",
+  "srsSortAscending": "За зростанням",
+  "srsSortDescending": "За спаданням",
+  "srsUnassignedSection": "Без розділу"
+}

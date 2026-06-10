@@ -1,0 +1,6 @@
+Resolving dependencies...
+The current Dart SDK version is 3.9.2.
+
+Because app_links 7.1.1 requires SDK version ^3.12.0 and no versions of app_links match >7.1.1 <8.0.0, app_links ^7.1.1 is forbidden.
+So, because quizdy depends on app_links ^7.1.1, version solving failed.
+Failed to update packages.

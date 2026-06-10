@@ -1,0 +1,156 @@
+name: quizdy
+description: "Quizdy - An interactive quiz application built with Flutter."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.14.0+41
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.9
+  desktop_drop: ^0.7.1
+  file_picker: ^11.0.1
+  flutter_bloc: ^9.1.1
+  flutter_svg: ^2.3.0
+  get_it: ^9.2.1
+  go_router: ^17.2.3
+  mime: ^2.0.0
+  pdf: ^3.12.0
+  platform_detail: ^5.4.0
+  flutter_launcher_icons: ^0.14.4
+  shared_preferences: ^2.5.5
+  web: ^1.1.1
+  crypto: ^3.0.7
+  url_launcher: ^6.3.2
+  gpt_markdown: ^1.1.7
+  flutter_math_fork: ^0.7.2
+  lucide_icons_flutter: ^3.1.14+1
+  qr_flutter: ^4.1.0
+  path_provider: ^2.1.5
+  collection: ^1.19.1
+  pasteboard: ^0.5.0
+  dio: ^5.9.2
+  cross_file: ^0.3.5+2
+  lottie: ^3.3.3
+  pdfrx: ^2.4.3
+  share_plus: ^12.0.2
+  app_links: ^7.1.1
+  in_app_update: ^4.2.3
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  msix: ^3.16.12
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.5
+  hive_ce_generator: ^1.11.2
+  build_runner: ^2.15.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - images/
+    - PRIVACY.md
+    - CHANGELOG.md
+    - app_config.json
+
+# Configuración para flutter_launcher_icons
+flutter_launcher_icons:
+  # Android
+  android: "launcher_icon"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "images/pictorial_mark.png"
+
+  # iOS
+  ios: true
+  remove_alpha_ios: true
+
+  # Windows
+  windows:
+    generate: true
+    image_path: "images/pictorial_mark.png"
+    icon_size: 48
+
+  # macOS
+  macos:
+    generate: true
+    image_path: "images/Quizdy_macos.png"
+
+  # Linux
+  linux:
+    generate: true
+    image_path: "images/pictorial_mark.png"
+
+  # Web
+  web:
+    generate: true
+    image_path: "images/pictorial_mark.png"
+    background_color: "#FFFFFF"
+    theme_color: "#000000"
+
+  # Imagen base
+  image_path: "images/pictorial_mark.png"
+  min_sdk_android: 21
+
+msix_config:
+  display_name: Quizdy
+  identity_name: vicajilau.QuizzApp
+  publisher: CN=B0585DC6-ACE7-4F2B-956B-CDC4AFBAFCCF
+  publisher_display_name: vicajilau
+  logo_path: .\images\pictorial_mark.png
+  languages: ar-sa, ca-es, de-de, el-gr, en-GB, es-ES, eu-ES, fr-fr, gl-es, hi-in, it-it, ja-jp, ka-ge, ko-kr, pt-br, ru-ru, uk-ua, zh-cn
+  capabilities: internetClient
+  file_extension: .quiz
+  protocol_activation: https, quizdy
+  app_uri_handler_hosts: vicajilau.github.io
+  store: true

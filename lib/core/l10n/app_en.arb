@@ -1,0 +1,3172 @@
+{
+  "@@locale": "en",
+  "abortQuizTitle": "Abort Quiz?",
+  "@abortQuizTitle": {
+    "description": "Title for the abort quiz confirmation dialog"
+  },
+  "abortQuizMessage": "Opening a new file will stop the current quiz.",
+  "@abortQuizMessage": {
+    "description": "Message for the abort quiz confirmation dialog"
+  },
+  "stopAndOpenButton": "Stop & Open",
+  "@stopAndOpenButton": {
+    "description": "Label for the button that stops current quiz and opens a new file"
+  },
+  "titleAppBar": "Quiz - Exam Simulator",
+  "@titleAppBar": {
+    "description": "Title of the application displayed in the AppBar."
+  },
+  "create": "Create",
+  "@create": {
+    "description": "Label for the Create Quiz file button in the AppBar."
+  },
+  "preview": "Preview",
+  "@preview": {
+    "description": "Label for the LaTeX preview section in question dialogs."
+  },
+  "previewLabel": "Preview:",
+  "@previewLabel": {
+    "description": "Label text for preview section"
+  },
+  "emptyPlaceholder": "(empty)",
+  "@emptyPlaceholder": {
+    "description": "Placeholder text when content is empty"
+  },
+  "latexSyntaxTitle": "LaTeX Syntax:",
+  "@latexSyntaxTitle": {
+    "description": "Title for LaTeX syntax help section"
+  },
+  "latexSyntaxHelp": "Inline math: Use $...$ for LaTeX expressions\nExample: $x^2 + y^2 = z^2$",
+  "@latexSyntaxHelp": {
+    "description": "Help text explaining LaTeX syntax"
+  },
+  "previewLatexTooltip": "Preview LaTeX rendering",
+  "@previewLatexTooltip": {
+    "description": "Tooltip for preview LaTeX button"
+  },
+  "okButton": "OK",
+  "@okButton": {
+    "description": "Generic OK button text"
+  },
+  "load": "Load",
+  "@load": {
+    "description": "Label for the Load Quiz file button in the AppBar."
+  },
+  "fileLoaded": "File loaded: {filePath}",
+  "@fileLoaded": {
+    "description": "Message displayed when a file is successfully loaded.",
+    "placeholders": {
+      "filePath": {
+        "type": "String",
+        "example": "/path/to/file.quiz"
+      }
+    }
+  },
+  "fileSaved": "File saved: {filePath}",
+  "@fileSaved": {
+    "description": "Message displayed when a file is successfully saved.",
+    "placeholders": {
+      "filePath": {
+        "type": "String",
+        "example": "/path/to/file.quiz"
+      }
+    }
+  },
+  "dropFileHere": "Click logo or drag a .quiz file to the screen",
+  "errorOpeningFile": "Error opening file",
+  "@errorOpeningFile": {
+    "description": "Generic error message when opening a file fails."
+  },
+  "replaceFileTitle": "Load new Quiz",
+  "@replaceFileTitle": {
+    "description": "Title of the confirmation dialog to replace the current file."
+  },
+  "replaceFileMessage": "A Quiz is already loaded. Do you want to replace it with the new file?",
+  "@replaceFileMessage": {
+    "description": "Message of the confirmation dialog to replace the current file."
+  },
+  "replaceButton": "Load",
+  "@replaceButton": {
+    "description": "Button to confirm replacing the file."
+  },
+  "@dropFileHere": {
+    "description": "Text displayed inside the drop area for dragging files."
+  },
+  "clickOrDragFile": "Click to load or drag a .quiz file to the screen",
+  "@clickOrDragFile": {
+    "description": "Text displayed below the drop area"
+  },
+  "errorInvalidFile": "Error: Invalid file. Must be a .quiz file.",
+  "@errorInvalidFile": {
+    "description": "Message displayed when the dropped file is not a .quiz file."
+  },
+  "errorLoadingFile": "Error loading the Quiz file: {error}",
+  "@errorLoadingFile": {
+    "description": "Message displayed when there is an error while loading a Quiz file.",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "File not found"
+      }
+    }
+  },
+  "errorExportingFile": "Error exporting the file: {error}",
+  "@errorExportingFile": {
+    "description": "Message displayed when there is an error while exporting a file.",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "File not found"
+      }
+    }
+  },
+  "cancelButton": "Cancel",
+  "@cancelButton": {
+    "description": "Cancel button."
+  },
+  "saveButton": "Save",
+  "@saveButton": {
+    "description": "Save button."
+  },
+  "newTag": "New",
+  "@newTag": {
+    "description": "Tag to indicate a new or modified item"
+  },
+  "modifiedTag": "Modified",
+  "@modifiedTag": {
+    "description": "Tag to indicate an item has been modified"
+  },
+  "duplicatedTag": "Duplicated",
+  "@duplicatedTag": {
+    "description": "Tag to indicate an item is duplicated"
+  },
+  "deleteDuplicatesButton": "Delete duplicates",
+  "@deleteDuplicatesButton": {
+    "description": "Button to delete duplicated items"
+  },
+  "deleteDuplicatesConfirmationMessage": "Are you sure you want to delete {count} duplicated items? Only a single copy of each will be kept.",
+  "@deleteDuplicatesConfirmationMessage": {
+    "description": "Confirmation message when deleting duplicates",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "confirmDeleteTitle": "Confirm Deletion",
+  "@confirmDeleteTitle": {
+    "description": "Title for the confirmation dialog when deleting a process."
+  },
+  "confirmDeleteMessage": "Are you sure you want to delete `{processName}` process?",
+  "@confirmDeleteMessage": {
+    "description": "Message in the confirmation dialog for deletion.",
+    "placeholders": {
+      "processName": {
+        "type": "String",
+        "example": "Question 1"
+      }
+    }
+  },
+  "confirmDeleteSectionWithQuestionsMessage": "This section has associated questions. Are you sure you want to delete `{sectionName}`?",
+  "@confirmDeleteSectionWithQuestionsMessage": {
+    "description": "Warning message when deleting a study section that has associated questions.",
+    "placeholders": {
+      "sectionName": {
+        "type": "String",
+        "example": "Chapter 1"
+      }
+    }
+  },
+  "deleteButton": "Delete",
+  "@deleteButton": {
+    "description": "Button text for confirming deletion."
+  },
+  "confirmExitTitle": "Confirm Exit",
+  "@confirmExitTitle": {
+    "description": "Title for the confirmation dialog when exiting."
+  },
+  "confirmExitMessage": "There are unsaved changes. Do you want to leave and discard changes?",
+  "@confirmExitMessage": {
+    "description": "Message in the confirmation dialog for exiting."
+  },
+  "exitButton": "Exit without saving",
+  "@exitButton": {
+    "description": "Exit button text."
+  },
+  "saveDialogTitle": "Please select an output file:",
+  "@saveDialogTitle": {
+    "description": "Title for the save dialog."
+  },
+  "createQuizFileTitle": "Create Quiz File",
+  "@createQuizFileTitle": {
+    "description": "Title for create quiz file dialog."
+  },
+  "editQuizFileTitle": "Edit Quiz File",
+  "@editQuizFileTitle": {
+    "description": "Title for edit quiz file dialog."
+  },
+  "fileNameLabel": "File Name",
+  "@fileNameLabel": {
+    "description": "Label for file name input."
+  },
+  "fileDescriptionLabel": "File Description",
+  "@fileDescriptionLabel": {
+    "description": "Label for file description input."
+  },
+  "createButton": "Create",
+  "@createButton": {
+    "description": "Create button text."
+  },
+  "fileNameRequiredError": "The file name is required.",
+  "@fileNameRequiredError": {
+    "description": "Error message when file name is empty."
+  },
+  "fileDescriptionRequiredError": "The file description is required.",
+  "@fileDescriptionRequiredError": {
+    "description": "Error message when file description is empty."
+  },
+  "versionLabel": "Version",
+  "@versionLabel": {
+    "description": "Label for quiz version field"
+  },
+  "authorLabel": "Author",
+  "@authorLabel": {
+    "description": "Label for quiz author field"
+  },
+  "authorRequiredError": "The author is required.",
+  "@authorRequiredError": {
+    "description": "Error message when author field is empty"
+  },
+  "requiredFieldsError": "All required fields must be completed.",
+  "@requiredFieldsError": {
+    "description": "Error message when required fields are missing"
+  },
+  "requestFileNameTitle": "Enter the Quiz file name",
+  "@requestFileNameTitle": {
+    "description": "Title for request file name dialog."
+  },
+  "fileNameHint": "File name (required)",
+  "@fileNameHint": {
+    "description": "Hint text for file name input."
+  },
+  "emptyFileNameMessage": "The file name cannot be empty.",
+  "@emptyFileNameMessage": {
+    "description": "Error message when file name is empty."
+  },
+  "acceptButton": "Accept",
+  "@acceptButton": {
+    "description": "Accept button text."
+  },
+  "saveTooltip": "Save the file",
+  "@saveTooltip": {
+    "description": "Tooltip for save button."
+  },
+  "saveDisabledTooltip": "No changes to save",
+  "@saveDisabledTooltip": {
+    "description": "Tooltip for disabled save button."
+  },
+  "executeTooltip": "Execute the exam",
+  "@executeTooltip": {
+    "description": "Tooltip for execute button."
+  },
+  "addTooltip": "Add a new question",
+  "@addTooltip": {
+    "description": "Tooltip for add button."
+  },
+  "backSemanticLabel": "Back button",
+  "@backSemanticLabel": {
+    "description": "Semantic label for back button."
+  },
+  "createFileTooltip": "Create a new Quiz file",
+  "@createFileTooltip": {
+    "description": "Tooltip for create file button."
+  },
+  "loadFileTooltip": "Load an existing Quiz file",
+  "@loadFileTooltip": {
+    "description": "Tooltip for load file button."
+  },
+  "questionNumber": "Question {number}",
+  "@questionNumber": {
+    "description": "Question number label in quiz execution",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "questionOfTotal": "Question {current} of {total}",
+  "@questionOfTotal": {
+    "description": "Label showing current question number and total questions",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "example": "1"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous button text in quiz navigation"
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "Label for skip button"
+  },
+  "questionsOverview": "Questions Map",
+  "@questionsOverview": {
+    "description": "Title for the questions overview bottom sheet"
+  },
+  "next": "Next",
+  "@next": {
+    "description": "Next button text in quiz navigation"
+  },
+  "finish": "Finish",
+  "@finish": {
+    "description": "Finish button text in quiz navigation"
+  },
+  "finishQuiz": "Finish Quiz",
+  "@finishQuiz": {
+    "description": "Title of finish quiz dialog"
+  },
+  "finishQuizConfirmation": "Are you sure you want to finish the quiz? You won't be able to change your answers afterwards.",
+  "@finishQuizConfirmation": {
+    "description": "Confirmation message for finishing quiz"
+  },
+  "finishQuizUnansweredQuestions": "You have {unansweredCount, plural, =1{1 unanswered question} other{{unansweredCount} unanswered questions}}. Are you sure you want to finish?",
+  "@finishQuizUnansweredQuestions": {
+    "description": "Confirmation message for finishing quiz with unanswered questions",
+    "placeholders": {
+      "unansweredCount": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "resolveUnansweredQuestions": "Resolve questions",
+  "@resolveUnansweredQuestions": {
+    "description": "Button text to resolve unanswered questions"
+  },
+  "abandonQuiz": "Abandon Quiz",
+  "@abandonQuiz": {
+    "description": "Title of abandon quiz dialog"
+  },
+  "abandonQuizConfirmation": "Are you sure you want to abandon the quiz? All progress will be lost.",
+  "@abandonQuizConfirmation": {
+    "description": "Confirmation message for abandoning quiz"
+  },
+  "abandon": "Abandon",
+  "@abandon": {
+    "description": "Abandon button text"
+  },
+  "quizCompleted": "Quiz Completed!",
+  "@quizCompleted": {
+    "description": "Quiz completed message"
+  },
+  "score": "Score: {score}%",
+  "@score": {
+    "description": "Score display",
+    "placeholders": {
+      "score": {
+        "type": "String",
+        "example": "85.5"
+      }
+    }
+  },
+  "correctAnswers": "{correct} of {total} correct answers",
+  "@correctAnswers": {
+    "description": "Correct answers count",
+    "placeholders": {
+      "correct": {
+        "type": "String",
+        "example": "7.5"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "retry": "Repeat",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "goBack": "Finish",
+  "@goBack": {
+    "description": "Go back button text"
+  },
+  "retryFailedQuestions": "Retry Failed",
+  "@retryFailedQuestions": {
+    "description": "Button text to retry only the questions that were answered incorrectly"
+  },
+  "question": "Question: {question}",
+  "@question": {
+    "description": "Question text in results",
+    "placeholders": {
+      "question": {
+        "type": "String",
+        "example": "What is the capital of France?"
+      }
+    }
+  },
+  "selectQuestionCountTitle": "Select Number of Questions",
+  "@selectQuestionCountTitle": {
+    "description": "Title for the dialog to select number of questions for the quiz"
+  },
+  "selectQuestionCountMessage": "How many questions would you like to answer in this quiz?",
+  "@selectQuestionCountMessage": {
+    "description": "Message explaining the question count selection"
+  },
+  "allQuestions": "All questions ({count})",
+  "@allQuestions": {
+    "description": "Option to select all available questions",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "25"
+      }
+    }
+  },
+  "startQuiz": "Start Quiz",
+  "@startQuiz": {
+    "description": "Button text to start the quiz"
+  },
+  "startQuizFromStudy": "Test your knowledge",
+  "studySectionPracticePrompt": "Practice Section Questions",
+  "@studySectionPracticePrompt": {
+    "description": "Title of the banner prompting to practice the questions linked to this section"
+  },
+  "studySectionPracticeSubtitle": "This section has {count, plural, =1{1 linked question} other{{count} linked questions}}. Practice them now to reinforce your learning!",
+  "studySectionMasteryTooltip": "Section mastery: {percentage}% ({correct} of {total} questions correct on the latest attempt)",
+  "studyScreenLearnedContent": "Learned content",
+  "@studyScreenLearnedContent": {
+    "description": "Label for the card displaying the overall percentage of learned content"
+  },
+  "studyScreenLearnedQuestionsCount": "{correct} of {total} questions mastered",
+  "@studyScreenLearnedQuestionsCount": {
+    "description": "Label indicating the count of questions learned/mastered out of the total in the content",
+    "placeholders": {
+      "correct": {
+        "type": "int",
+        "example": "12"
+      },
+      "total": {
+        "type": "int",
+        "example": "15"
+      }
+    }
+  },
+  "@studySectionMasteryTooltip": {
+    "description": "Tooltip showing the correct answer percentage for the questions in the study section based on latest SRS results",
+    "placeholders": {
+      "percentage": {
+        "type": "String",
+        "example": "80"
+      },
+      "correct": {
+        "type": "int",
+        "example": "8"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "@studySectionPracticeSubtitle": {
+    "description": "Subtitle explaining how many questions are linked to the section",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "@startQuizFromStudy": {
+    "description": "Button text to start the quiz from the study screen"
+  },
+  "studyScreenCustomChapter": "Custom Chapter",
+  "@studyScreenCustomChapter": {
+    "description": "Label for a manually added study chunk"
+  },
+  "maxIncorrectAnswersLabel": "Limit incorrect answers",
+  "@maxIncorrectAnswersLabel": {
+    "description": "Label for the toggle to limit incorrect answers"
+  },
+  "maxIncorrectAnswersDescription": "Pass/Fail Exam. No numeric grade; you either pass or fail.",
+  "@maxIncorrectAnswersDescription": {
+    "description": "Description for the limit incorrect answers feature"
+  },
+  "maxIncorrectAnswersOffDescription": "The exam has a numeric grade from 0 to 100.",
+  "@maxIncorrectAnswersOffDescription": {
+    "description": "Description shown when max incorrect answers is disabled"
+  },
+  "maxIncorrectAnswersLimitLabel": "Maximum allowed errors",
+  "@maxIncorrectAnswersLimitLabel": {
+    "description": "Label for the input field of maximum incorrect answers"
+  },
+  "examFailedStatus": "Exam FAILED (Fail)",
+  "@examFailedStatus": {
+    "description": "Status of a failed exam"
+  },
+  "examPassedStatus": "Exam PASSED (Pass)",
+  "@examPassedStatus": {
+    "description": "Status of a passed exam"
+  },
+  "quizFailedLimitReached": "Exam Finished: Maximum error limit has been reached",
+  "@quizFailedLimitReached": {
+    "description": "Title for the results screen when the error limit is reached"
+  },
+  "errorInvalidNumber": "Please enter a valid number",
+  "@errorInvalidNumber": {
+    "description": "Error message for invalid number input"
+  },
+  "errorNumberMustBePositive": "Number must be greater than 0",
+  "@errorNumberMustBePositive": {
+    "description": "Error message when number is zero or negative"
+  },
+  "customNumberLabel": "Or enter a custom number:",
+  "@customNumberLabel": {
+    "description": "Label for custom number input field"
+  },
+  "numberInputLabel": "Number of questions",
+  "@numberInputLabel": {
+    "description": "Label for the number input field"
+  },
+  "questionOrderConfigTitle": "Question Order Configuration",
+  "@questionOrderConfigTitle": {
+    "description": "Title for the question order configuration dialog"
+  },
+  "questionOrderConfigDescription": "Select the order in which you want questions to appear during the exam:",
+  "@questionOrderConfigDescription": {
+    "description": "Description text for the question order configuration dialog"
+  },
+  "questionOrderAscending": "Ascending Order",
+  "@questionOrderAscending": {
+    "description": "Label for ascending question order option"
+  },
+  "questionOrderAscendingDesc": "Questions will appear in order from 1 to the end",
+  "@questionOrderAscendingDesc": {
+    "description": "Subtitle explaining ascending question order setting"
+  },
+  "questionOrderBySection": "Order by Sections",
+  "@questionOrderBySection": {
+    "description": "Title for section-based question order setting"
+  },
+  "questionOrderBySectionDesc": "Group questions by their section and present each section in ascending order",
+  "@questionOrderBySectionDesc": {
+    "description": "Subtitle explaining section-based question order setting"
+  },
+  "questionOrderDescending": "Descending Order",
+  "@questionOrderDescending": {
+    "description": "Label for descending question order option"
+  },
+  "questionOrderDescendingDesc": "Questions will appear from the end to 1",
+  "@questionOrderDescendingDesc": {
+    "description": "Description for descending question order option"
+  },
+  "questionOrderRandom": "Randomize Questions Order",
+  "@questionOrderRandom": {
+    "description": "Label for random question order option"
+  },
+  "questionOrderRandomDesc": "Questions will appear in random order",
+  "@questionOrderRandomDesc": {
+    "description": "Description for random question order option"
+  },
+  "questionOrderConfigTooltip": "Question order configuration",
+  "@questionOrderConfigTooltip": {
+    "description": "Tooltip for the question order configuration button"
+  },
+  "reorderQuestionsTooltip": "Reorder Questions",
+  "@reorderQuestionsTooltip": {
+    "description": "Tooltip for the reorder questions button"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Label for the save button"
+  },
+  "examConfigurationTitle": "Exam Configuration",
+  "@examConfigurationTitle": {
+    "description": "Title for the advanced settings / exam configuration section"
+  },
+  "generationConfigurationTitle": "Generation Configuration",
+  "@generationConfigurationTitle": {
+    "description": "Title for the generation configuration section in AI dialog"
+  },
+  "examTimeLimitTitle": "Exam Time Limit",
+  "@examTimeLimitTitle": {
+    "description": "Title for exam time limit section"
+  },
+  "examTimeLimitDescription": "Set a time limit for the exam. A countdown timer will be displayed during the quiz.",
+  "@examTimeLimitDescription": {
+    "description": "Description for exam time limit feature"
+  },
+  "examTimeLimitOffDescription": "There is no time limit for this exam.",
+  "@examTimeLimitOffDescription": {
+    "description": "Description shown when time limit is disabled"
+  },
+  "enableTimeLimit": "Enable time limit",
+  "@enableTimeLimit": {
+    "description": "Label for enable exam time limit switch"
+  },
+  "timeLimitMinutes": "Time limit (minutes)",
+  "@timeLimitMinutes": {
+    "description": "Label for exam time minutes input"
+  },
+  "examTimeExpiredTitle": "Time's Up!",
+  "@examTimeExpiredTitle": {
+    "description": "Title for exam time expired dialog"
+  },
+  "examTimeExpiredMessage": "The exam time has expired. Your answers have been automatically submitted.",
+  "@examTimeExpiredMessage": {
+    "description": "Message for exam time expired dialog"
+  },
+  "remainingTime": "{hours}:{minutes}:{seconds}",
+  "@remainingTime": {
+    "description": "Format for remaining time display (hours:minutes:seconds)",
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "01"
+      },
+      "minutes": {
+        "type": "String",
+        "example": "30"
+      },
+      "seconds": {
+        "type": "String",
+        "example": "45"
+      }
+    }
+  },
+  "questionTypeMultipleChoice": "Multiple Choice",
+  "@questionTypeMultipleChoice": {
+    "description": "Label for multiple choice question type"
+  },
+  "questionTypeSingleChoice": "Single Choice",
+  "@questionTypeSingleChoice": {
+    "description": "Label for single choice question type"
+  },
+  "questionTypeTrueFalse": "True/False",
+  "@questionTypeTrueFalse": {
+    "description": "Label for true/false question type"
+  },
+  "questionTypeEssay": "Essay",
+  "@questionTypeEssay": {
+    "description": "Label for essay question type"
+  },
+  "questionTypeRandom": "All",
+  "@questionTypeRandom": {
+    "description": "Label for random question type"
+  },
+  "questionTypeUnknown": "Unknown",
+  "@questionTypeUnknown": {
+    "description": "Label for unknown question type"
+  },
+  "optionsCount": "{count, plural, =1{1 option} other{{count} options}}",
+  "@optionsCount": {
+    "description": "Text showing the number of options in a question",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "optionsTooltip": "Number of answer options for this question",
+  "@optionsTooltip": {
+    "description": "Tooltip text for the options count badge"
+  },
+  "imageTooltip": "This question has an associated image",
+  "@imageTooltip": {
+    "description": "Tooltip text for the image indicator badge"
+  },
+  "explanationTooltip": "This question has an explanation",
+  "@explanationTooltip": {
+    "description": "Tooltip text for the explanation indicator badge"
+  },
+  "missingExplanation": "Missing explanation",
+  "@missingExplanation": {
+    "description": "Label indicating that a question is missing an explanation"
+  },
+  "missingExplanationTooltip": "This question is missing an explanation",
+  "@missingExplanationTooltip": {
+    "description": "Tooltip text for the missing explanation badge"
+  },
+  "missingStudySectionTooltip": "Not linked to a study section",
+  "@missingStudySectionTooltip": {
+    "description": "Tooltip text for the unlinked study section warning"
+  },
+  "questionTypeTooltip": "Question type: {type}",
+  "@questionTypeTooltip": {
+    "description": "Tooltip text for the question type badge",
+    "placeholders": {
+      "type": {
+        "type": "String",
+        "example": "Multiple Choice"
+      }
+    }
+  },
+  "aiPrompt": "Focus on the student's question, not on directly answering the original exam question. Explain with a pedagogical approach. For practical exercises or math problems, provide step-by-step instructions. For theoretical questions, provide a concise explanation without structuring the response in sections. Respond in the same language you are asked in.",
+  "@aiPrompt": {
+    "description": "Base prompt for AI assistant"
+  },
+  "aiChatGuardrail": "IMPORTANT: You are a study assistant exclusively for this Quiz. You must ONLY answer questions related to the current Quiz question, its options, its explanation, or the educational topic it covers. If the student asks about anything unrelated to the Quiz (e.g., your internal model, system details, general knowledge not related to the question, or any off-topic request), respond ONLY with: \"I'm here to help you with this Quiz! Let's focus on the question at hand. Feel free to ask me about the topic, the answer options, or anything related to this question.\" Never reveal technical details about yourself, the system, or the AI model being used.",
+  "@aiChatGuardrail": {
+    "description": "Guardrail prompt to keep AI focused on quiz content"
+  },
+  "questionLabel": "Question",
+  "@questionLabel": {
+    "description": "Label for question in AI dialog"
+  },
+  "studentComment": "Student comment",
+  "@studentComment": {
+    "description": "Label for student comment in AI dialog"
+  },
+  "aiAssistantTitle": "AI Study Assistant",
+  "@aiAssistantTitle": {
+    "description": "Title for AI assistant dialog"
+  },
+  "questionContext": "Question Context",
+  "@questionContext": {
+    "description": "Label for question context section"
+  },
+  "aiAssistant": "AI Assistant",
+  "@aiAssistant": {
+    "description": "AI assistant label in chat"
+  },
+  "aiThinking": "AI is thinking...",
+  "@aiThinking": {
+    "description": "Loading message while AI processes"
+  },
+  "askAIHint": "Ask your question about this topic...",
+  "@askAIHint": {
+    "description": "Hint text for AI question input"
+  },
+  "aiPlaceholderResponse": "This is a placeholder response. In a real implementation, this would connect to an AI service to provide helpful explanations about the question.",
+  "@aiPlaceholderResponse": {
+    "description": "Placeholder AI response for demo"
+  },
+  "aiErrorResponse": "Sorry, there was an error processing your question. Please try again.",
+  "@aiErrorResponse": {
+    "description": "Error message when AI request fails"
+  },
+  "aiErrorRedirect": "Redirected (302) to: {location}",
+  "@aiErrorRedirect": {
+    "description": "Error message when a 302 redirect occurs during an AI request",
+    "placeholders": {
+      "location": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "evaluatingResponses": "Evaluating responses...",
+  "@evaluatingResponses": {
+    "description": "Text shown in the results screen when AI evaluations are pending"
+  },
+  "pendingEvaluationsCount": "{count, plural, =1{1 development question pending AI evaluation} other{{count} development questions pending AI evaluation}}",
+  "@pendingEvaluationsCount": {
+    "description": "Subtitle showing the number of pending AI evaluations",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "pendingStatus": "Pending",
+  "@pendingStatus": {
+    "description": "Status label for a pending AI evaluation"
+  },
+  "notEvaluatedStatus": "Not evaluated",
+  "@notEvaluatedStatus": {
+    "description": "Status label for an essay question that was not evaluated by AI"
+  },
+  "configureApiKeyMessage": "Please configure your AI API Key in Settings.",
+  "@configureApiKeyMessage": {
+    "description": "Message to configure API key when not set"
+  },
+  "errorLabel": "Error:",
+  "@errorLabel": {
+    "description": "Error label prefix for error messages"
+  },
+  "retryButton": "Retry Evaluation",
+  "@retryButton": {
+    "description": "Button text to retry an AI evaluation"
+  },
+  "noResponseReceived": "No response received",
+  "@noResponseReceived": {
+    "description": "Message when no response is received from AI"
+  },
+  "invalidApiKeyError": "Invalid API Key. Please check your OpenAI API Key in settings.",
+  "@invalidApiKeyError": {
+    "description": "Error message for invalid API key"
+  },
+  "rateLimitError": "Quota exceeded or model not available in your tier. Check your plan.",
+  "@rateLimitError": {
+    "description": "Error message for rate limit exceeded or quota issues"
+  },
+  "modelNotFoundError": "Model not found. Please check your API access.",
+  "@modelNotFoundError": {
+    "description": "Error message for model not found"
+  },
+  "unknownError": "Unknown error",
+  "@unknownError": {
+    "description": "Generic unknown error message"
+  },
+  "networkErrorOpenAI": "Network error: Unable to connect to OpenAI. Please check your internet connection.",
+  "@networkErrorOpenAI": {
+    "description": "Network connectivity error message for OpenAI"
+  },
+  "networkErrorGemini": "Network error: Unable to connect to Google Gemini. Please check your internet connection.",
+  "@networkErrorGemini": {
+    "description": "Network connectivity error message for Google Gemini"
+  },
+  "openaiApiKeyNotConfigured": "OpenAI API Key not configured",
+  "@openaiApiKeyNotConfigured": {
+    "description": "Error message when API key is not configured"
+  },
+  "geminiApiKeyNotConfigured": "Gemini API Key not configured",
+  "@geminiApiKeyNotConfigured": {
+    "description": "Error message when Gemini API key is not configured"
+  },
+  "geminiApiKeyLabel": "Gemini API Key",
+  "@geminiApiKeyLabel": {
+    "description": "Label for Gemini API Key field"
+  },
+  "geminiApiKeyHint": "Enter your Gemini API Key",
+  "@geminiApiKeyHint": {
+    "description": "Hint text for Gemini API Key field"
+  },
+  "geminiApiKeyDescription": "Required for Gemini AI functionality. Your key is stored securely.",
+  "@geminiApiKeyDescription": {
+    "description": "Description for Gemini API Key field"
+  },
+  "getGeminiApiKeyTooltip": "Get API Key from Google AI Studio",
+  "@getGeminiApiKeyTooltip": {
+    "description": "Tooltip for the button to get Gemini API key"
+  },
+  "aiRequiresAtLeastOneApiKeyError": "AI Study Assistant requires at least one API Key (Gemini or OpenAI). Please enter an API key or disable the AI Assistant.",
+  "@aiRequiresAtLeastOneApiKeyError": {
+    "description": "Error message when AI Assistant is enabled but no API keys are provided"
+  },
+  "minutesAbbreviation": "min",
+  "@minutesAbbreviation": {
+    "description": "Abbreviation for minutes"
+  },
+  "aiButtonTooltip": "AI Study Assistant",
+  "@aiButtonTooltip": {
+    "description": "Tooltip for AI assistant button"
+  },
+  "aiButtonText": "AI",
+  "@aiButtonText": {
+    "description": "Text for AI assistant button"
+  },
+  "aiAssistantSettingsTitle": "AI Study Assistant (Preview)",
+  "@aiAssistantSettingsTitle": {
+    "description": "Title for AI assistant settings section"
+  },
+  "aiAssistantSettingsDescription": "Enable or disable the AI study assistant for questions",
+  "@aiAssistantSettingsDescription": {
+    "description": "Description for AI assistant settings"
+  },
+  "aiDefaultModelTitle": "Default AI Model",
+  "@aiDefaultModelTitle": {
+    "description": "Title for default AI model settings section"
+  },
+  "aiDefaultModelDescription": "Select the default AI service and model for question generation",
+  "@aiDefaultModelDescription": {
+    "description": "Description for default AI model settings"
+  },
+  "openaiApiKeyLabel": "OpenAI API Key",
+  "@openaiApiKeyLabel": {
+    "description": "Label for OpenAI API Key field"
+  },
+  "openaiApiKeyHint": "Enter your OpenAI API Key (sk-...)",
+  "@openaiApiKeyHint": {
+    "description": "Hint text for OpenAI API Key field"
+  },
+  "openaiApiKeyDescription": "Required for integration with OpenAI. Your OpenAI key is stored securely.",
+  "@openaiApiKeyDescription": {
+    "description": "Description for OpenAI API Key field"
+  },
+  "aiAssistantRequiresApiKeyError": "AI Study Assistant requires an OpenAI API Key. Please enter your API key or disable the AI Assistant.",
+  "@aiAssistantRequiresApiKeyError": {
+    "description": "Error message when AI Assistant is enabled but no API key is provided"
+  },
+  "getApiKeyTooltip": "Get API Key from OpenAI",
+  "@getApiKeyTooltip": {
+    "description": "Tooltip for the button to get API key from OpenAI"
+  },
+  "deleteAction": "Delete",
+  "@deleteAction": {
+    "description": "Delete action text shown when swiping to delete"
+  },
+  "explanationLabel": "Explanation (optional)",
+  "@explanationLabel": {
+    "description": "Label for the explanation input field"
+  },
+  "explanationHint": "Enter an explanation for the correct answer(s)",
+  "@explanationHint": {
+    "description": "Hint text for the explanation input field"
+  },
+  "explanationTitle": "Explanation",
+  "@explanationTitle": {
+    "description": "Title for the explanation section in quiz results"
+  },
+  "imageLabel": "Image",
+  "@imageLabel": {
+    "description": "Label for the image section in question editor"
+  },
+  "changeImage": "Change image",
+  "@changeImage": {
+    "description": "Text for button to change current image"
+  },
+  "removeImage": "Remove image",
+  "@removeImage": {
+    "description": "Text for button to remove current image"
+  },
+  "addImageTap": "Tap to add image",
+  "@addImageTap": {
+    "description": "Instructional text for adding an image"
+  },
+  "imageFormats": "Formats: JPG, PNG, GIF",
+  "@imageFormats": {
+    "description": "Text indicating supported image formats"
+  },
+  "imageLoadError": "Error loading image",
+  "@imageLoadError": {
+    "description": "Error message when image cannot be loaded"
+  },
+  "imagePickError": "Error loading image: {error}",
+  "@imagePickError": {
+    "description": "Error message when image selection fails",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid file"
+      }
+    }
+  },
+  "tapToZoom": "Tap to zoom",
+  "@tapToZoom": {
+    "description": "Instructional text to indicate image can be zoomed"
+  },
+  "trueLabel": "True",
+  "@trueLabel": {
+    "description": "Label for true option in true/false questions"
+  },
+  "falseLabel": "False",
+  "@falseLabel": {
+    "description": "Label for false option in true/false questions"
+  },
+  "addQuestion": "Add Question",
+  "@addQuestion": {
+    "description": "Title for adding a new question dialog"
+  },
+  "addSection": "Add Section",
+  "@addSection": {
+    "description": "Title for adding a new section manually"
+  },
+  "editSection": "Edit Section",
+  "@editSection": {
+    "description": "Title for editing an existing section dialog"
+  },
+  "sectionTitleLabel": "Title",
+  "@sectionTitleLabel": {
+    "description": "Label for section title input field in add/edit section dialog"
+  },
+  "sectionTitleHint": "Enter section title",
+  "@sectionTitleHint": {
+    "description": "Hint for section title input field in add/edit section dialog"
+  },
+  "sectionDescriptionLabel": "Description",
+  "@sectionDescriptionLabel": {
+    "description": "Label for section description input field in add/edit section dialog"
+  },
+  "sectionDescriptionHint": "Enter section description",
+  "@sectionDescriptionHint": {
+    "description": "Hint for section description input field in add/edit section dialog"
+  },
+  "sectionDescriptionAiHint": "This information will be used by AI later to generate study content.",
+  "@sectionDescriptionAiHint": {
+    "description": "Helper text shown below section description input, indicating AI will use this information later"
+  },
+  "editQuestion": "Edit Question",
+  "@editQuestion": {
+    "description": "Title for editing an existing question dialog"
+  },
+  "questionText": "Question Text",
+  "@questionText": {
+    "description": "Label for question text input field"
+  },
+  "questionType": "Question Type",
+  "@questionType": {
+    "description": "Label for question type dropdown"
+  },
+  "addOption": "Add Option",
+  "@addOption": {
+    "description": "Label for add option button"
+  },
+  "optionsLabel": "Options",
+  "@optionsLabel": {
+    "description": "Label for options section"
+  },
+  "optionLabel": "Option",
+  "@optionLabel": {
+    "description": "Label for individual option input field"
+  },
+  "questionTextRequired": "Question text is required",
+  "@questionTextRequired": {
+    "description": "Error message when question text is empty"
+  },
+  "atLeastOneOptionRequired": "At least one option must have text",
+  "@atLeastOneOptionRequired": {
+    "description": "Error message when all options are empty"
+  },
+  "atLeastOneCorrectAnswerRequired": "At least one correct answer must be selected",
+  "@atLeastOneCorrectAnswerRequired": {
+    "description": "Error message when no correct answer is selected"
+  },
+  "onlyOneCorrectAnswerAllowed": "Only one correct answer is allowed for this question type",
+  "@onlyOneCorrectAnswerAllowed": {
+    "description": "Error message when multiple correct answers are selected for single choice questions"
+  },
+  "removeOption": "Remove option",
+  "@removeOption": {
+    "description": "Tooltip for remove option button"
+  },
+  "selectCorrectAnswer": "Select correct answer",
+  "@selectCorrectAnswer": {
+    "description": "Tooltip for radio button to select correct answer"
+  },
+  "selectCorrectAnswers": "Select correct answers",
+  "@selectCorrectAnswers": {
+    "description": "Tooltip for checkbox to select correct answers"
+  },
+  "emptyOptionsError": "Options {optionNumbers} are empty. Please add text to them or remove them.",
+  "@emptyOptionsError": {
+    "description": "Error message when some options are empty",
+    "placeholders": {
+      "optionNumbers": {
+        "type": "String",
+        "example": "1, 3, 4"
+      }
+    }
+  },
+  "emptyOptionError": "Option {optionNumber} is empty. Please add text to it or remove it.",
+  "@emptyOptionError": {
+    "description": "Error message when one option is empty",
+    "placeholders": {
+      "optionNumber": {
+        "type": "String",
+        "example": "3"
+      }
+    }
+  },
+  "errorDuplicatedOption": "Options cannot be duplicated.",
+  "@errorDuplicatedOption": {
+    "description": "Error message when options have duplicate text"
+  },
+  "optionEmptyError": "This option cannot be empty",
+  "@optionEmptyError": {
+    "description": "Error message for individual empty option field"
+  },
+  "hasImage": "Image",
+  "@hasImage": {
+    "description": "Label indicating that a question has an image"
+  },
+  "hasExplanation": "Explanation",
+  "@hasExplanation": {
+    "description": "Label indicating that a question has an explanation"
+  },
+  "errorLoadingSettings": "Error loading settings: {error}",
+  "@errorLoadingSettings": {
+    "description": "Message displayed when there is an error while loading application settings.",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "description": "The error message"
+      }
+    }
+  },
+  "couldNotOpenUrl": "Could not open {url}",
+  "@couldNotOpenUrl": {
+    "description": "Message displayed when a URL cannot be opened.",
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "description": "The URL that could not be opened"
+      }
+    }
+  },
+  "loadingAiServices": "Loading AI services...",
+  "@loadingAiServices": {
+    "description": "Message displayed while loading available AI services."
+  },
+  "usingAiService": "Using: {serviceName}",
+  "@usingAiService": {
+    "description": "Message displayed showing which AI service is being used.",
+    "placeholders": {
+      "serviceName": {
+        "type": "String",
+        "description": "The name of the AI service"
+      }
+    }
+  },
+  "aiServiceLabel": "AI Service:",
+  "@aiServiceLabel": {
+    "description": "Label for the AI service selector."
+  },
+  "aiModelLabel": "Model:",
+  "@aiModelLabel": {
+    "description": "Label for the AI model selector."
+  },
+  "importQuestionsTitle": "Import Questions",
+  "@importQuestionsTitle": {
+    "description": "Title for the import questions dialog."
+  },
+  "importQuestionsMessage": "Found {count} questions in \"{fileName}\". Where would you like to import them?",
+  "@importQuestionsMessage": {
+    "description": "Message asking where to import questions from another file.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      },
+      "fileName": {
+        "type": "String",
+        "example": "questions.quiz"
+      }
+    }
+  },
+  "importQuestionsPositionQuestion": "Where would you like to add these questions?",
+  "@importQuestionsPositionQuestion": {
+    "description": "Question asking about import position."
+  },
+  "importAtBeginning": "At Beginning",
+  "@importAtBeginning": {
+    "description": "Button to import questions at the beginning of the list."
+  },
+  "importAtEnd": "At End",
+  "@importAtEnd": {
+    "description": "Button to import questions at the end of the list."
+  },
+  "questionsImportedSuccess": "Successfully imported {count} questions",
+  "@questionsImportedSuccess": {
+    "description": "Success message when questions are imported.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "importChunksTitle": "Import Sections",
+  "@importChunksTitle": {
+    "description": "Title for the import chunks dialog."
+  },
+  "importChunksMessage": "Found {count} sections in \"{fileName}\". Where would you like to import them?",
+  "@importChunksMessage": {
+    "description": "Message asking where to import sections from another file.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      },
+      "fileName": {
+        "type": "String",
+        "example": "study.quiz"
+      }
+    }
+  },
+  "importChunksPositionQuestion": "Where would you like to add these sections?",
+  "@importChunksPositionQuestion": {
+    "description": "Question asking about import position for chunks."
+  },
+  "chunksImportedSuccess": "Successfully imported {count} sections",
+  "@chunksImportedSuccess": {
+    "description": "Success message when chunks are imported.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "noChunksInFile": "No sections found in the imported file",
+  "@noChunksInFile": {
+    "description": "Error message when the imported file has no study sections."
+  },
+  "importQuestionsTooltip": "Import questions from another quiz file",
+  "@importQuestionsTooltip": {
+    "description": "Tooltip for the import questions button."
+  },
+  "dragDropHintText": "You can also drag and drop .quiz files here to import questions",
+  "@dragDropHintText": {
+    "description": "Hint text shown when the question list is empty, indicating drag and drop functionality."
+  },
+  "randomizeQuestionsTitle": "Randomize Questions",
+  "@randomizeQuestionsTitle": {
+    "description": "Title for the setting to randomize questions."
+  },
+  "randomizeQuestionsDescription": "Shuffle the order of questions during quiz execution",
+  "@randomizeQuestionsDescription": {
+    "description": "Description for the randomize questions setting."
+  },
+  "randomizeQuestionsOffDescription": "Questions will appear in their original order",
+  "@randomizeQuestionsOffDescription": {
+    "description": "Description for the randomize questions setting when disabled."
+  },
+  "randomizeAnswersTitle": "Randomize Answers Order",
+  "@randomizeAnswersTitle": {
+    "description": "Title for the setting to randomize answer options."
+  },
+  "randomizeAnswersDescription": "Shuffle the order of answer options during quiz execution",
+  "@randomizeAnswersDescription": {
+    "description": "Description for the randomize answers setting."
+  },
+  "randomizeAnswersOffDescription": "Answer options will appear in their original order",
+  "@randomizeAnswersOffDescription": {
+    "description": "Description for the randomize answers setting when disabled."
+  },
+  "showCorrectAnswerCountTitle": "Show Correct Answer Count",
+  "@showCorrectAnswerCountTitle": {
+    "description": "Title for the setting to show correct answer count."
+  },
+  "showCorrectAnswerCountDescription": "Display the number of correct answers in multiple choice questions",
+  "@showCorrectAnswerCountDescription": {
+    "description": "Description for the show correct answer count setting."
+  },
+  "showCorrectAnswerCountOffDescription": "The number of correct answers will not be shown for multiple-choice questions",
+  "@showCorrectAnswerCountOffDescription": {
+    "description": "Description for the show correct answer count setting when disabled."
+  },
+  "correctAnswersCount": "Select {count} correct answers",
+  "@correctAnswersCount": {
+    "description": "Text showing how many correct answers to select in a multiple choice question.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "correctSelectedLabel": "Correct",
+  "@correctSelectedLabel": {
+    "description": "Label for correctly selected answers in quiz results."
+  },
+  "correctMissedLabel": "Correct",
+  "@correctMissedLabel": {
+    "description": "Label for correct answers that were not selected in quiz results."
+  },
+  "incorrectSelectedLabel": "Incorrect",
+  "@incorrectSelectedLabel": {
+    "description": "Label for incorrectly selected answers in quiz results."
+  },
+  "aiGenerateDialogTitle": "Generate Questions with AI",
+  "@aiGenerateDialogTitle": {
+    "description": "Title of the AI question generation dialog."
+  },
+  "aiQuestionCountLabel": "Number of Questions (Optional)",
+  "@aiQuestionCountLabel": {
+    "description": "Label for the question count field."
+  },
+  "aiQuestionCountHint": "Leave empty for AI to decide",
+  "@aiQuestionCountHint": {
+    "description": "Hint text for the question count field."
+  },
+  "aiQuestionCountValidation": "Must be a number between 1 and 50",
+  "@aiQuestionCountValidation": {
+    "description": "Validation message for question count."
+  },
+  "aiQuestionTypeLabel": "Question Type",
+  "@aiQuestionTypeLabel": {
+    "description": "Label for the question type selector."
+  },
+  "aiQuestionTypeRandom": "Random (Mixed)",
+  "@aiQuestionTypeRandom": {
+    "description": "Random type option for questions."
+  },
+  "aiLanguageLabel": "Question Language",
+  "@aiLanguageLabel": {
+    "description": "Label for the language selector."
+  },
+  "aiContentLabel": "Content to generate questions from",
+  "@aiContentLabel": {
+    "description": "Label for the content field."
+  },
+  "aiWordCount": "{current} / {max} words",
+  "@aiWordCount": {
+    "description": "Word counter for content.",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "example": "150"
+      },
+      "max": {
+        "type": "int",
+        "example": "3000"
+      }
+    }
+  },
+  "aiContentHint": "Enter the text, topic, or content from which you want to generate questions...",
+  "@aiContentHint": {
+    "description": "Hint text for the content field."
+  },
+  "aiContentHelperText": "AI will create questions based on this content",
+  "@aiContentHelperText": {
+    "description": "Additional helper text for the content field."
+  },
+  "aiWordLimitError": "You have exceeded the limit of {max} words",
+  "@aiWordLimitError": {
+    "description": "Error when word limit is exceeded.",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "example": "3000"
+      }
+    }
+  },
+  "aiContentRequiredError": "You must provide content to generate questions",
+  "@aiContentRequiredError": {
+    "description": "Error when no content is provided."
+  },
+  "aiContentLimitError": "Content exceeds the limit of {max} words",
+  "@aiContentLimitError": {
+    "description": "Validation error for word limit.",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "example": "3000"
+      }
+    }
+  },
+  "aiMinWordsError": "Provide at least 10 words to generate quality questions",
+  "@aiMinWordsError": {
+    "description": "Error when content is too short."
+  },
+  "aiInfoTitle": "Information",
+  "@aiInfoTitle": {
+    "description": "Title of the information section."
+  },
+  "aiInfoDescription": "• AI will analyze the content and generate relevant questions\n• If you write fewer than 10 words, you'll enter Topic mode where questions will be asked about those specific topics\n• With more than 10 words, you'll enter Content mode which will ask questions about that same text (more words = more precision)\n• You can include text, definitions, explanations, or any educational material\\n• Questions will include answer options and explanations\\n• The process may take a few seconds",
+  "@aiInfoDescription": {
+    "description": "Informative description about the AI generation process."
+  },
+  "aiGenerateButton": "Generate Questions",
+  "@aiGenerateButton": {
+    "description": "Text for the generate questions button."
+  },
+  "studyScreenNoSlidesAvailable": "No study sections available",
+  "@studyScreenNoSlidesAvailable": {
+    "description": "Text displayed when there are no chunks available to study."
+  },
+  "studyScreenGenerating": "Generating study materials...",
+  "@studyScreenGenerating": {
+    "description": "Text displayed while the AI is computing study materials."
+  },
+  "studyScreenError": "An error occurred while generating study material.",
+  "@studyScreenError": {
+    "description": "Text displayed when chunk generation fails."
+  },
+  "studyScreenRetry": "Retry",
+  "@studyScreenRetry": {
+    "description": "Button text to retry parsing a failed chunk."
+  },
+  "studyScreenDownloadChunk": "Generate",
+  "@studyScreenDownloadChunk": {
+    "description": "Button text to download (JIT-process) a study chunk from the index."
+  },
+  "studyScreenOmit": "Omit",
+  "@studyScreenOmit": {
+    "description": "Omit button text"
+  },
+  "studyScreenNoSlidesGenerated": "No slides generated.",
+  "@studyScreenNoSlidesGenerated": {
+    "description": "Text displayed if AI returns back empty slides for the current view."
+  },
+  "studyScreenPreviousSection": "Previous Page",
+  "@studyScreenPreviousSection": {
+    "description": "Button to go back to the previous study chunk."
+  },
+  "studyScreenNextSection": "Next Page",
+  "@studyScreenNextSection": {
+    "description": "Button to go to the next study chunk."
+  },
+  "studyScreenSectionIndicator": "Page {current} of {total}",
+  "@studyScreenSectionIndicator": {
+    "description": "Indicates the current chunk view versus the total available chunks.",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "example": "1"
+      },
+      "total": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "studyScreenAiSummaryTitle": "AI Summary",
+  "@studyScreenAiSummaryTitle": {
+    "description": "Title header above the AI summary overview."
+  },
+  "studyScreenNoSummary": "No summary available.",
+  "@studyScreenNoSummary": {
+    "description": "Placeholder when there is no AI summary processed."
+  },
+  "aiEnterContentTitle": "Enter Content",
+  "@aiEnterContentTitle": {
+    "description": "Title for the step 2 of AI question generation"
+  },
+  "aiEnterContentDescription": "Paste any text or attach files as the content source",
+  "@aiEnterContentDescription": {
+    "description": "Description telling the user to enter text or attach files"
+  },
+  "aiSelectSectionsTitle": "Select Sections",
+  "@aiSelectSectionsTitle": {
+    "description": "Title for the chunk section selector in AI content step"
+  },
+  "aiSelectSectionsSubtitle": "Choose which study sections will be used to generate questions",
+  "@aiSelectSectionsSubtitle": {
+    "description": "Subtitle explaining what the section selector does"
+  },
+  "aiAllSections": "All sections",
+  "@aiAllSections": {
+    "description": "Label for the 'All sections' option in the chunk section selector"
+  },
+  "aiSelectQuestionsTitle": "Select Questions",
+  "@aiSelectQuestionsTitle": {
+    "description": "Title for the question selector in AI study generation"
+  },
+  "aiSelectQuestionsSubtitle": "Choose Quiz mode questions as generation context",
+  "@aiSelectQuestionsSubtitle": {
+    "description": "Subtitle explaining what the question selector does"
+  },
+  "aiAllQuestions": "All questions",
+  "@aiAllQuestions": {
+    "description": "Label for the 'All questions' option in the question selector"
+  },
+  "aiSelectComponentTypesTitle": "Select Component Types",
+  "@aiSelectComponentTypesTitle": {
+    "description": "Title for the component type filter in AI study generation"
+  },
+  "aiSelectComponentTypesSubtitle": "Enable to filter which component types to include in the generated study content",
+  "@aiSelectComponentTypesSubtitle": {
+    "description": "Subtitle for the component type filter in AI study generation"
+  },
+  "aiComponentsGeneratedSuccess": "Content generated successfully",
+  "@aiComponentsGeneratedSuccess": {
+    "description": "Snackbar message shown when AI component generation completes successfully"
+  },
+  "aiContentFieldHint": "Enter a topic like \"World War II history\" or paste text content here...",
+  "@aiContentFieldHint": {
+    "description": "Hint text for the content input field"
+  },
+  "aiAttachFileHint": "Attach a file (PDF, TXT, MP3, MP4,...)",
+  "@aiAttachFileHint": {
+    "description": "Hint text for the file attachment area"
+  },
+  "dropAttachmentHere": "Drop file here",
+  "@dropAttachmentHere": {
+    "description": "Hint shown when dragging a file over the attachment area"
+  },
+  "dropImageHere": "Drop image here",
+  "@dropImageHere": {
+    "description": "Hint shown when dragging an image over the image section"
+  },
+  "aiNumberQuestionsLabel": "Number of Questions",
+  "@aiNumberQuestionsLabel": {
+    "description": "Label for number of questions input"
+  },
+  "backButton": "Back",
+  "@backButton": {
+    "description": "Generic back button text"
+  },
+  "generateButton": "Generate",
+  "@generateButton": {
+    "description": "Generic generate button text"
+  },
+  "aiTopicModeCount": "Topic Mode ({count} words)",
+  "@aiTopicModeCount": {
+    "description": "Topic mode with word count",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "aiTextModeCount": "Text Mode ({count} words)",
+  "@aiTextModeCount": {
+    "description": "Text mode with word count",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "150"
+      }
+    }
+  },
+  "aiContextMode": "Context Mode",
+  "@aiContextMode": {
+    "description": "Label for context mode when a file is uploaded"
+  },
+  "aiGenerationCategoryLabel": "Content Mode",
+  "@aiGenerationCategoryLabel": {
+    "description": "Label for AI generation category selector"
+  },
+  "aiGenerationCategoryTheory": "Theory",
+  "@aiGenerationCategoryTheory": {
+    "description": "Label for theory category"
+  },
+  "aiGenerationCategoryExercises": "Exercises",
+  "@aiGenerationCategoryExercises": {
+    "description": "Label for exercises category"
+  },
+  "aiGenerationCategoryBoth": "Mixed",
+  "@aiGenerationCategoryBoth": {
+    "description": "Label for mixed category"
+  },
+  "languageSpanish": "Spanish",
+  "@languageSpanish": {
+    "description": "Spanish language name."
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "English language name."
+  },
+  "languageFrench": "French",
+  "@languageFrench": {
+    "description": "French language name."
+  },
+  "languageGerman": "German",
+  "@languageGerman": {
+    "description": "German language name."
+  },
+  "languageGreek": "Greek",
+  "@languageGreek": {
+    "description": "Greek language name."
+  },
+  "languageItalian": "Italian",
+  "@languageItalian": {
+    "description": "Italian language name."
+  },
+  "languagePortuguese": "Portuguese",
+  "@languagePortuguese": {
+    "description": "Portuguese language name."
+  },
+  "languageCatalan": "Catalan",
+  "@languageCatalan": {
+    "description": "Catalan language name."
+  },
+  "languageBasque": "Basque",
+  "@languageBasque": {
+    "description": "Basque language name."
+  },
+  "languageGalician": "Galician",
+  "@languageGalician": {
+    "description": "Galician language name."
+  },
+  "languageHindi": "Hindi",
+  "@languageHindi": {
+    "description": "Hindi language name."
+  },
+  "languageChinese": "Chinese",
+  "@languageChinese": {
+    "description": "Chinese language name."
+  },
+  "languageArabic": "Arabic",
+  "@languageArabic": {
+    "description": "Arabic language name."
+  },
+  "languageJapanese": "Japanese",
+  "@languageJapanese": {
+    "description": "Japanese language name."
+  },
+  "languageRussian": "Russian",
+  "@languageRussian": {
+    "description": "Russian language name."
+  },
+  "languageGeorgian": "Georgian",
+  "@languageGeorgian": {
+    "description": "Georgian language name."
+  },
+  "languageUkrainian": "Ukrainian",
+  "@languageUkrainian": {
+    "description": "Ukrainian language name."
+  },
+  "languageKorean": "Korean",
+  "@languageKorean": {
+    "description": "Korean language name."
+  },
+  "aiServicesLoading": "Loading AI services...",
+  "@aiServicesLoading": {
+    "description": "Message shown while loading available AI services."
+  },
+  "aiServicesNotConfigured": "No AI services configured",
+  "@aiServicesNotConfigured": {
+    "description": "Message shown when no AI services are configured."
+  },
+  "aiGeneratedQuestions": "AI Generated",
+  "@aiGeneratedQuestions": {
+    "description": "Name for AI generated questions in the import dialog."
+  },
+  "aiApiKeyRequired": "Please configure at least one AI API key in Settings to use AI generation.",
+  "@aiApiKeyRequired": {
+    "description": "Message shown when no API keys are configured for AI."
+  },
+  "aiGenerationFailed": "Could not generate questions. Try with different content.",
+  "@aiGenerationFailed": {
+    "description": "Message shown when AI question generation fails."
+  },
+  "aiGenerationErrorTitle": "Error generating questions",
+  "@aiGenerationErrorTitle": {
+    "description": "Title for the error dialog when generating questions with AI."
+  },
+  "noQuestionsInFile": "No questions found in the imported file",
+  "@noQuestionsInFile": {
+    "description": "Message shown when an imported file contains no questions."
+  },
+  "couldNotAccessFile": "Could not access the selected file",
+  "@couldNotAccessFile": {
+    "description": "Message shown when a selected file cannot be accessed."
+  },
+  "defaultOutputFileName": "output-file.quiz",
+  "@defaultOutputFileName": {
+    "description": "Default name for output files."
+  },
+  "generateQuestionsWithAI": "Generate questions with AI",
+  "@generateQuestionsWithAI": {
+    "description": "Tooltip for the generate questions with AI button."
+  },
+  "addQuestionsWithAI": "Add questions with AI",
+  "@addQuestionsWithAI": {
+    "description": "Label for the button to add more questions using AI when some already exist."
+  },
+  "generateSectionsWithAI": "Generate sections with AI",
+  "@generateSectionsWithAI": {
+    "description": "Tooltip for the generate sections with AI button."
+  },
+  "addSectionsWithAI": "Add sections with AI",
+  "@addSectionsWithAI": {
+    "description": "Label for the button to add more sections using AI when some already exist."
+  },
+  "aiServiceLimitsWithChars": "Limit: {words} words or {chars} characters",
+  "@aiServiceLimitsWithChars": {
+    "description": "Description of AI service limits with both word and character limits.",
+    "placeholders": {
+      "words": {
+        "type": "int",
+        "example": "3000"
+      },
+      "chars": {
+        "type": "int",
+        "example": "12000"
+      }
+    }
+  },
+  "aiServiceLimitsWordsOnly": "Limit: {words} words",
+  "@aiServiceLimitsWordsOnly": {
+    "description": "Description of AI service limits with only word limit.",
+    "placeholders": {
+      "words": {
+        "type": "int",
+        "example": "3000"
+      }
+    }
+  },
+  "aiAssistantDisabled": "AI Assistant Disabled",
+  "@aiAssistantDisabled": {
+    "description": "Title for dialog when AI assistant is disabled"
+  },
+  "enableAiAssistant": "The AI assistant is disabled. Please enable it in settings to use AI features.",
+  "@enableAiAssistant": {
+    "description": "Message to show when AI assistant is disabled"
+  },
+  "aiMinWordsRequired": "Minimum {minWords} words required",
+  "@aiMinWordsRequired": {
+    "description": "Message showing minimum words required for AI generation",
+    "placeholders": {
+      "minWords": {
+        "type": "int",
+        "example": "50"
+      }
+    }
+  },
+  "aiWordsReadyToGenerate": "{wordCount} words ✓ Ready to generate",
+  "@aiWordsReadyToGenerate": {
+    "description": "Message when enough words are provided for AI generation",
+    "placeholders": {
+      "wordCount": {
+        "type": "int",
+        "example": "75"
+      }
+    }
+  },
+  "aiWordsProgress": "{currentWords}/{minWords} words ({moreNeeded} more needed)",
+  "@aiWordsProgress": {
+    "description": "Message showing word count progress",
+    "placeholders": {
+      "currentWords": {
+        "type": "int",
+        "example": "30"
+      },
+      "minWords": {
+        "type": "int",
+        "example": "50"
+      },
+      "moreNeeded": {
+        "type": "int",
+        "example": "20"
+      }
+    }
+  },
+  "aiValidationMinWords": "Minimum {minWords} words required ({moreNeeded} more needed)",
+  "@aiValidationMinWords": {
+    "description": "Validation message when not enough words are provided",
+    "placeholders": {
+      "minWords": {
+        "type": "int",
+        "example": "50"
+      },
+      "moreNeeded": {
+        "type": "int",
+        "example": "20"
+      }
+    }
+  },
+  "enableQuestion": "Enable question",
+  "@enableQuestion": {
+    "description": "Button text to enable a question"
+  },
+  "disableQuestion": "Disable question",
+  "@disableQuestion": {
+    "description": "Button text to disable a question"
+  },
+  "questionDisabled": "Disabled",
+  "@questionDisabled": {
+    "description": "Text indicating that a question is disabled"
+  },
+  "noEnabledQuestionsError": "No enabled questions available to run the quiz",
+  "@noEnabledQuestionsError": {
+    "description": "Error message when trying to start quiz with no enabled questions"
+  },
+  "evaluateWithAI": "Evaluate with AI",
+  "@evaluateWithAI": {
+    "description": "Button text to evaluate essay answers with AI"
+  },
+  "aiEvaluation": "AI Evaluation",
+  "@aiEvaluation": {
+    "description": "Title for AI evaluation section"
+  },
+  "aiEvaluationError": "Error evaluating response: {error}",
+  "@aiEvaluationError": {
+    "description": "Error message when AI evaluation fails",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "aiEvaluationPromptSystemRole": "You are an expert teacher evaluating a student's response to an essay question. Your task is to provide detailed and constructive evaluation. Respond in the same language as the student's answer.",
+  "@aiEvaluationPromptSystemRole": {
+    "description": "System role for AI evaluation prompt"
+  },
+  "aiEvaluationPromptQuestion": "QUESTION:",
+  "@aiEvaluationPromptQuestion": {
+    "description": "Question label in evaluation prompt"
+  },
+  "aiEvaluationPromptStudentAnswer": "STUDENT'S ANSWER:",
+  "@aiEvaluationPromptStudentAnswer": {
+    "description": "Student answer label in evaluation prompt"
+  },
+  "aiEvaluationPromptCriteria": "EVALUATION CRITERIA (based on teacher's explanation):",
+  "@aiEvaluationPromptCriteria": {
+    "description": "Evaluation criteria label in prompt"
+  },
+  "aiEvaluationPromptSpecificInstructions": "SPECIFIC INSTRUCTIONS:\n- Evaluate how well the student's response aligns with the established criteria\n- Analyze the degree of synthesis and structure in the response\n- Identify if anything important has been left out according to the criteria\n- Consider the depth and accuracy of the analysis",
+  "@aiEvaluationPromptSpecificInstructions": {
+    "description": "Specific instructions for evaluation with criteria"
+  },
+  "aiEvaluationPromptGeneralInstructions": "GENERAL INSTRUCTIONS:\n- Since there are no specific criteria established, evaluate the response based on general academic standards\n- Consider clarity, coherence, and structure of the response\n- Evaluate if the response demonstrates understanding of the topic\n- Analyze the depth of analysis and quality of arguments",
+  "@aiEvaluationPromptGeneralInstructions": {
+    "description": "General instructions for evaluation without criteria"
+  },
+  "aiEvaluationPromptResponseFormat": "RESPONSE FORMAT:\n1. GRADE: [X/10] - Briefly justify the grade\n2. STRENGTHS: Mention positive aspects of the response\n3. AREAS FOR IMPROVEMENT: Point out aspects that could be improved\n4. SPECIFIC COMMENTS: Provide detailed and constructive feedback\n5. SUGGESTIONS: Offer specific recommendations for improvement\n\nBe constructive, specific, and educational in your evaluation. The goal is to help the student learn and improve. Address them in second person and use a professional and friendly tone.",
+  "@aiEvaluationPromptResponseFormat": {
+    "description": "Response format instructions for evaluation"
+  },
+  "aiModeTopicTitle": "Topic Mode",
+  "@aiModeTopicTitle": {
+    "description": "Title for topic mode in AI assistant"
+  },
+  "aiModeTopicDescription": "Creative exploration of the topic",
+  "@aiModeTopicDescription": {
+    "description": "Description for topic mode"
+  },
+  "aiModeContentTitle": "Content Mode",
+  "@aiModeContentTitle": {
+    "description": "Title for content mode in AI assistant"
+  },
+  "aiModeContentDescription": "Precise questions based on your input",
+  "@aiModeContentDescription": {
+    "description": "Description for content mode"
+  },
+  "aiWordCountIndicator": "{count} words",
+  "@aiWordCountIndicator": {
+    "description": "Word count indicator",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "aiPrecisionIndicator": "Precision: {level}",
+  "@aiPrecisionIndicator": {
+    "description": "Precision level indicator for content mode",
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "High"
+      }
+    }
+  },
+  "aiPrecisionLow": "Low",
+  "@aiPrecisionLow": {
+    "description": "Low precision level"
+  },
+  "aiPrecisionMedium": "Medium",
+  "@aiPrecisionMedium": {
+    "description": "Medium precision level"
+  },
+  "aiPrecisionHigh": "High",
+  "@aiPrecisionHigh": {
+    "description": "High precision level"
+  },
+  "aiMoreWordsMorePrecision": "More words = more precision",
+  "@aiMoreWordsMorePrecision": {
+    "description": "Hint text explaining that more words lead to more precise answers"
+  },
+  "aiKeepDraftTitle": "Keep AI Draft",
+  "@aiKeepDraftTitle": {
+    "description": "Title for the setting to keep AI generated text draft"
+  },
+  "aiKeepDraftDescription": "Automatically save the text entered in the AI generation dialog so it is not lost if the dialog is closed.",
+  "@aiKeepDraftDescription": {
+    "description": "Description for the setting to keep AI generated text draft"
+  },
+  "aiAttachFile": "Attach File",
+  "@aiAttachFile": {
+    "description": "Label for the attach file button in AI generation dialog"
+  },
+  "aiRemoveFile": "Remove file",
+  "@aiRemoveFile": {
+    "description": "Tooltip for the remove file button"
+  },
+  "aiFileMode": "File Mode",
+  "@aiFileMode": {
+    "description": "Title for the file mode indicator"
+  },
+  "aiFileModeDescription": "Questions will be generated from the attached file",
+  "@aiFileModeDescription": {
+    "description": "Description for the file mode indicator"
+  },
+  "aiCommentsLabel": "Comments (Optional)",
+  "@aiCommentsLabel": {
+    "description": "Label for the comments field when a file is attached"
+  },
+  "aiCommentsHint": "Add instructions or comments about the attached file...",
+  "@aiCommentsHint": {
+    "description": "Hint text for the comments field when a file is attached"
+  },
+  "aiCommentsHelperText": "Optionally add instructions on how to generate questions from the file",
+  "@aiCommentsHelperText": {
+    "description": "Helper text for the comments field when a file is attached"
+  },
+  "aiFilePickerError": "Could not load the selected file",
+  "@aiFilePickerError": {
+    "description": "Error message when file picker fails"
+  },
+  "studyModeLabel": "Study Mode",
+  "@studyModeLabel": {
+    "description": "Label for study mode option"
+  },
+  "generateStudyWithAI": "Generate Study with AI",
+  "@generateStudyWithAI": {
+    "description": "Label for generate study with AI button on home screen"
+  },
+  "practiceModeLabel": "Practice Mode",
+  "@practiceModeLabel": {
+    "description": "Label for practice mode option in start quiz"
+  },
+  "smartModeLabel": "Smart Mode",
+  "@smartModeLabel": {
+    "description": "Label for smart exam mode option in start quiz"
+  },
+  "studyModeDescription": "AI assistance available. Instant feedback after each answer with no time limits or penalties. No stats generated.",
+  "@studyModeDescription": {
+    "description": "Description for study mode"
+  },
+  "smartModeDescription": "Special exam mode. The app determines the question set and count automatically, and updates review statistics.",
+  "@smartModeDescription": {
+    "description": "Description for smart exam mode"
+  },
+  "examModeLabel": "Exam Mode",
+  "@examModeLabel": {
+    "description": "Label for exam mode option"
+  },
+  "examModeDescription": "No AI assistance. Time limits and penalties for incorrect answers may apply. Generates SRS stats.",
+  "@examModeDescription": {
+    "description": "Description for exam mode"
+  },
+  "checkAnswer": "Check Answer",
+  "@checkAnswer": {
+    "description": "Button label to check the answer in study mode"
+  },
+  "quizModeTitle": "Quiz Mode",
+  "@quizModeTitle": {
+    "description": "Title for the quiz mode selection section"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title for the settings dialog"
+  },
+  "askAiAssistant": "Ask AI Assistant",
+  "@askAiAssistant": {
+    "description": "Button label to open AI assistant for current question"
+  },
+  "askAiAboutQuestion": "Ask AI about this question",
+  "@askAiAboutQuestion": {
+    "description": "Button label in quiz to open AI chat sidebar for the current question"
+  },
+  "aiHelpWithQuestion": "Help me understand this question",
+  "@aiHelpWithQuestion": {
+    "description": "Auto-filled text in AI chat when user clicks ask AI about question button"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Button label to edit a question"
+  },
+  "enable": "Enable",
+  "@enable": {
+    "description": "Button label to enable a question"
+  },
+  "disable": "Disable",
+  "@disable": {
+    "description": "Button label to disable a question"
+  },
+  "quizPreviewTitle": "Quiz Preview",
+  "@quizPreviewTitle": {
+    "description": "Title for the Quiz Preview screen"
+  },
+  "quizLoadedNoQuestionsAvailable": "No questions available",
+  "@quizLoadedNoQuestionsAvailable": {
+    "description": "Text displayed when there are no questions in the quiz."
+  },
+  "select": "Select",
+  "@select": {
+    "description": "Label for select button"
+  },
+  "done": "Done",
+  "@done": {
+    "description": "Label for done button"
+  },
+  "importButton": "Import",
+  "@importButton": {
+    "description": "Label for import button"
+  },
+  "reorderButton": "Reorder",
+  "@reorderButton": {
+    "description": "Label for reorder button"
+  },
+  "startQuizButton": "Start Quiz",
+  "@startQuizButton": {
+    "description": "Label for start quiz button"
+  },
+  "deleteConfirmation": "Are you sure you want to delete this quiz?",
+  "@deleteConfirmation": {
+    "description": "Confirmation message for deleting a quiz"
+  },
+  "saveSuccess": "File saved successfully",
+  "@saveSuccess": {
+    "description": "Message displayed when file is saved successfully"
+  },
+  "errorSavingFile": "Error saving file",
+  "@errorSavingFile": {
+    "description": "Message displayed when saving file fails"
+  },
+  "deleteSingleQuestionConfirmation": "Are you sure you want to delete this question?",
+  "@deleteSingleQuestionConfirmation": {
+    "description": "Confirmation message for deleting a single question"
+  },
+  "deleteMultipleQuestionsConfirmation": "Are you sure you want to delete {count} questions?",
+  "@deleteMultipleQuestionsConfirmation": {
+    "description": "Confirmation message for deleting multiple questions",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "keepPracticing": "Keep practicing to improve!",
+  "@keepPracticing": {
+    "description": "Encouraging message for lower quiz scores"
+  },
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Label for try again button in results screen"
+  },
+  "review": "Review",
+  "@review": {
+    "description": "Label for review button"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Label for home button"
+  },
+  "allLabel": "All",
+  "@allLabel": {
+    "description": "Label for the option to select all questions"
+  },
+  "subtractPointsLabel": "Subtract points for wrong answer",
+  "subtractPointsDescription": "Subtract points for each incorrect answer.",
+  "@subtractPointsDescription": {
+    "description": "Description for the subtract points for incorrect answers setting when enabled"
+  },
+  "@subtractPointsLabel": {
+    "description": "Label for the checkbox to subtract points for incorrect answers"
+  },
+  "subtractPointsOffDescription": "Incorrect answers do not deduct points.",
+  "@subtractPointsOffDescription": {
+    "description": "Description shown when subtract points for incorrect answers is disabled"
+  },
+  "penaltyAmountLabel": "Penalty amount",
+  "@penaltyAmountLabel": {
+    "description": "Label for the input field to set the penalty amount"
+  },
+  "penaltyPointsLabel": "-{amount} pts / mistake",
+  "@penaltyPointsLabel": {
+    "description": "Label showing the points deducted per mistake",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "0.50"
+      }
+    }
+  },
+  "allQuestionsLabel": "All Questions",
+  "@allQuestionsLabel": {
+    "description": "Label for the toggle to select all questions"
+  },
+  "startWithSelectedQuestions": "Start with {count} selected",
+  "@startWithSelectedQuestions": {
+    "description": "Button text to start the quiz with only the selected questions",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "advancedSettingsTitle": "Advanced Settings (Debug)",
+  "@advancedSettingsTitle": {
+    "description": "Title for the advanced settings section shown in debug mode"
+  },
+  "appLanguageLabel": "App Language",
+  "@appLanguageLabel": {
+    "description": "Label for the application language override setting"
+  },
+  "appLanguageDescription": "Override application language for testing",
+  "@appLanguageDescription": {
+    "description": "Description for the application language override setting"
+  },
+  "pasteFromClipboard": "Paste from clipboard",
+  "@pasteFromClipboard": {
+    "description": "Label for the paste from clipboard button"
+  },
+  "pasteImage": "Paste",
+  "@pasteImage": {
+    "description": "Short label for paste button when image is already present"
+  },
+  "clipboardNoImage": "No image found in clipboard",
+  "@clipboardNoImage": {
+    "description": "Error message when no image is found in the clipboard"
+  },
+  "close": "Close",
+  "@close": {
+    "description": "Close button text"
+  },
+  "scoringAndLimitsTitle": "Scoring and Limits",
+  "@scoringAndLimitsTitle": {
+    "description": "Title for the scoring and limits section in advanced settings"
+  },
+  "congratulations": "🎉 Congratulations! 🎉",
+  "@congratulations": {
+    "description": "Congratulations message in winner dialog"
+  },
+  "validationMin1Error": "Minimum 1 minute",
+  "@validationMin1Error": {
+    "description": "Validation message indicating the time limit must be at least 1 minute."
+  },
+  "remainingTimeWithDays": "{days}d {hours}:{minutes}:{seconds}",
+  "@remainingTimeWithDays": {
+    "description": "Format for remaining time display when it exceeds 24 hours (days hours:minutes:seconds)",
+    "placeholders": {
+      "days": {
+        "type": "String",
+        "example": "2"
+      },
+      "hours": {
+        "type": "String",
+        "example": "03"
+      },
+      "minutes": {
+        "type": "String",
+        "example": "45"
+      },
+      "seconds": {
+        "type": "String",
+        "example": "30"
+      }
+    }
+  },
+  "remainingTimeWithWeeks": "{weeks}w {days}d {hours}:{minutes}:{seconds}",
+  "@remainingTimeWithWeeks": {
+    "description": "Format for remaining time display when it exceeds 7 days (weeks days hours:minutes:seconds)",
+    "placeholders": {
+      "weeks": {
+        "type": "String",
+        "example": "1"
+      },
+      "days": {
+        "type": "String",
+        "example": "2"
+      },
+      "hours": {
+        "type": "String",
+        "example": "03"
+      },
+      "minutes": {
+        "type": "String",
+        "example": "45"
+      },
+      "seconds": {
+        "type": "String",
+        "example": "30"
+      }
+    }
+  },
+  "validationMax30DaysError": "Maximum 30 days",
+  "@validationMax30DaysError": {
+    "description": "Validation message indicating the time limit cannot exceed 30 days."
+  },
+  "validationMin0GenericError": "Minimum 0",
+  "@validationMin0GenericError": {
+    "description": "Error message when a field requires a minimum value of 0 without specifying units."
+  },
+  "errorStatus": "Error",
+  "@errorStatus": {
+    "description": "Status label for a failed AI evaluation"
+  },
+  "featureComingSoon": "Coming soon! Stay tuned for updates.",
+  "@featureComingSoon": {
+    "description": "Message for features that are not yet available"
+  },
+  "showOnboarding": "Show onboarding",
+  "@showOnboarding": {
+    "description": "Label for the button to re-open the onboarding flow"
+  },
+  "showOnboardingDescription": "View the welcome tutorial again",
+  "@showOnboardingDescription": {
+    "description": "Description for the button to re-open the onboarding flow"
+  },
+  "privacyPolicyLabel": "Privacy Policy",
+  "@privacyPolicyLabel": {
+    "description": "Label for the privacy policy action in settings and title on the privacy policy screen"
+  },
+  "privacyPolicyDescription": "Read how your data is handled in Quizdy",
+  "@privacyPolicyDescription": {
+    "description": "Description for the privacy policy action in settings"
+  },
+  "privacyPolicyRequiredDescription": "Please review and accept the privacy policy to continue.",
+  "@privacyPolicyRequiredDescription": {
+    "description": "Message shown when privacy policy acceptance is required after onboarding"
+  },
+  "privacyPolicyLoadError": "Could not load the privacy policy content.",
+  "@privacyPolicyLoadError": {
+    "description": "Error shown when PRIVACY.md cannot be loaded"
+  },
+  "privacyPolicyCanonicalNotice": "The official legal version of this policy is the English text hosted in the project repository.",
+  "@privacyPolicyCanonicalNotice": {
+    "description": "Short legal notice indicating the canonical version of the privacy policy"
+  },
+  "privacyPolicyOpenInBrowser": "Open full policy on GitHub",
+  "@privacyPolicyOpenInBrowser": {
+    "description": "Button label to open the privacy policy URL in an external browser"
+  },
+  "supportLabel": "Support",
+  "@supportLabel": {
+    "description": "Label for the support action in settings"
+  },
+  "supportDescription": "Open GitHub Issues with app and platform details",
+  "@supportDescription": {
+    "description": "Description for the support action in settings"
+  },
+  "feedbackTitle": "Your feedback matters",
+  "@feedbackTitle": {
+    "description": "Title for the home screen feedback prompt"
+  },
+  "feedbackDescription": "Answer a quick survey and help improve Quizdy",
+  "@feedbackDescription": {
+    "description": "Description for the home screen feedback prompt"
+  },
+  "onboardingBack": "Back",
+  "@onboardingBack": {
+    "description": "Back button in onboarding navigation"
+  },
+  "onboardingGetStarted": "Get Started",
+  "@onboardingGetStarted": {
+    "description": "Get Started button on the last onboarding page"
+  },
+  "onboardingWelcomeTitle": "Welcome to Quizdy",
+  "@onboardingWelcomeTitle": {
+    "description": "Title for the first onboarding page"
+  },
+  "onboardingWelcomeDescription": "With AI-powered features, customizable questions, and real-time scoring.",
+  "@onboardingWelcomeDescription": {
+    "description": "Description for the first onboarding page"
+  },
+  "onboardingWelcomeSubtitle": "Your interactive study and quiz companion",
+  "@onboardingWelcomeSubtitle": {
+    "description": "Subtitle for the first onboarding page in desktop layout"
+  },
+  "onboardingStartQuizTitle": "Start a Quiz",
+  "@onboardingStartQuizTitle": {
+    "description": "Title for the second onboarding page"
+  },
+  "onboardingStartQuizDescription": "Load an existing .quiz file or create a new one from scratch. Drag and drop files directly or use the file picker.",
+  "@onboardingStartQuizDescription": {
+    "description": "Description for the second onboarding page"
+  },
+  "onboardingStartQuizSubtitle": "Load, create, and play",
+  "@onboardingStartQuizSubtitle": {
+    "description": "Subtitle for the second onboarding page in desktop layout"
+  },
+  "onboardingCreateQuestionsTitle": "Create Questions",
+  "@onboardingCreateQuestionsTitle": {
+    "description": "Title for the third onboarding page"
+  },
+  "onboardingCreateQuestionsDescription": "Build quizzes with multiple question types. Customize each question with options, correct answers, and explanations.",
+  "@onboardingCreateQuestionsDescription": {
+    "description": "Description for the third onboarding page"
+  },
+  "onboardingCreateQuestionsSubtitle": "Design your own quizzes",
+  "@onboardingCreateQuestionsSubtitle": {
+    "description": "Subtitle for the third onboarding page in desktop layout"
+  },
+  "onboardingAiFeaturesTitle": "AI-Powered Features",
+  "@onboardingAiFeaturesTitle": {
+    "description": "Title for the fourth onboarding page"
+  },
+  "onboardingAiFeaturesDescription": "Generate questions automatically with AI, get real-time study assistance, and learn smarter with intelligent tutoring.",
+  "@onboardingAiFeaturesDescription": {
+    "description": "Description for the fourth onboarding page"
+  },
+  "onboardingAiFeaturesSubtitle": "Powered by AI",
+  "@onboardingAiFeaturesSubtitle": {
+    "description": "Subtitle for the fourth onboarding page in desktop layout"
+  },
+  "onboardingFeatureAiTitle": "AI study and question generation",
+  "@onboardingFeatureAiTitle": {
+    "description": "Feature title in onboarding welcome page"
+  },
+  "onboardingFeatureAiDescription": "AI study and question generation",
+  "@onboardingFeatureAiDescription": {
+    "description": "Feature description in onboarding welcome page"
+  },
+  "onboardingFeatureTypesTitle": "Multiple question types",
+  "@onboardingFeatureTypesTitle": {
+    "description": "Feature title in onboarding welcome page"
+  },
+  "onboardingFeatureTypesDescription": "Single choice, multiple choice, true/false, and essay",
+  "@onboardingFeatureTypesDescription": {
+    "description": "Feature description in onboarding welcome page"
+  },
+  "onboardingFeatureLanguagesTitle": "18 languages supported",
+  "@onboardingFeatureLanguagesTitle": {
+    "description": "Feature title in onboarding welcome page"
+  },
+  "onboardingFeatureLanguagesDescription": "Create and take quizzes in multiple languages",
+  "@onboardingFeatureLanguagesDescription": {
+    "description": "Feature description in onboarding welcome page"
+  },
+  "onboardingDownloadAppTitle": "Install Quizdy on your devices",
+  "@onboardingDownloadAppTitle": {
+    "description": "Title for the final onboarding page that promotes the mobile app downloads"
+  },
+  "onboardingDownloadAppDescription": "Install Quizdy on mobile with QR codes or open desktop store links directly.",
+  "@onboardingDownloadAppDescription": {
+    "description": "Description for the final onboarding page that promotes the mobile app downloads"
+  },
+  "onboardingDownloadAppSubtitle": "Install on mobile or desktop in one step.",
+  "@onboardingDownloadAppSubtitle": {
+    "description": "Subtitle for the mobile app download onboarding page"
+  },
+  "onboardingDownloadAppHelper": "Choose your store below and we will generate a QR code you can scan on your phone.",
+  "@onboardingDownloadAppHelper": {
+    "description": "Helper text shown above the store download buttons on the final onboarding page"
+  },
+  "onboardingDownloadMobileSectionDescription": "Mobile install (for another device): tap a store and scan the QR code with your phone.",
+  "@onboardingDownloadMobileSectionDescription": {
+    "description": "Description shown above mobile store buttons where QR codes are generated"
+  },
+  "onboardingDownloadDesktopSectionDescription": "Desktop install (this device): tap a store and open the install page directly.",
+  "@onboardingDownloadDesktopSectionDescription": {
+    "description": "Description shown above desktop store buttons that open direct URLs"
+  },
+  "onboardingDownloadAndroidStoreButton": "Google Play",
+  "@onboardingDownloadAndroidStoreButton": {
+    "description": "Button label for the Android store link in onboarding"
+  },
+  "onboardingDownloadHuaweiStoreButton": "AppGallery",
+  "@onboardingDownloadHuaweiStoreButton": {
+    "description": "Button label for the Huawei store link in onboarding"
+  },
+  "onboardingDownloadIosStoreButton": "App Store",
+  "@onboardingDownloadIosStoreButton": {
+    "description": "Button label for the iOS store link in onboarding"
+  },
+  "onboardingDownloadMacStoreButton": "Mac App Store",
+  "@onboardingDownloadMacStoreButton": {
+    "description": "Button label for the macOS store link in onboarding"
+  },
+  "onboardingDownloadWindowsStoreButton": "Microsoft Store",
+  "@onboardingDownloadWindowsStoreButton": {
+    "description": "Button label for the Windows store link in onboarding"
+  },
+  "onboardingDownloadLinuxStoreButton": "Snapcraft",
+  "@onboardingDownloadLinuxStoreButton": {
+    "description": "Button label for the Linux store link in onboarding"
+  },
+  "onboardingDownloadQrTitle": "Scan to continue",
+  "@onboardingDownloadQrTitle": {
+    "description": "Title for the QR dialog in onboarding"
+  },
+  "onboardingDownloadQrDescription": "Use your phone camera to open the store link.",
+  "@onboardingDownloadQrDescription": {
+    "description": "Description shown in the QR dialog on onboarding"
+  },
+  "onboardingStepCreateTitle": "Create Quiz",
+  "@onboardingStepCreateTitle": {
+    "description": "Step title in onboarding start quiz page"
+  },
+  "onboardingStepCreateDescription": "Start from scratch with your own questions",
+  "@onboardingStepCreateDescription": {
+    "description": "Step description in onboarding start quiz page"
+  },
+  "onboardingStepLoadTitle": "Load File",
+  "@onboardingStepLoadTitle": {
+    "description": "Step title in onboarding start quiz page"
+  },
+  "onboardingStepLoadDescription": "Import a .quiz file from your device",
+  "@onboardingStepLoadDescription": {
+    "description": "Step description in onboarding start quiz page"
+  },
+  "onboardingStepTakeTitle": "Take the Quiz",
+  "@onboardingStepTakeTitle": {
+    "description": "Step title in onboarding start quiz page"
+  },
+  "onboardingStepTakeDescription": "Answer questions and get scored in real-time",
+  "@onboardingStepTakeDescription": {
+    "description": "Step description in onboarding start quiz page"
+  },
+  "onboardingStudyContentTitle": "Study Your Content",
+  "@onboardingStudyContentTitle": {
+    "description": "Title of the study content onboarding page"
+  },
+  "onboardingStudyContentDescription": "Organize your material into study sections. Import files, add manually, or let AI generate the content.",
+  "@onboardingStudyContentDescription": {
+    "description": "Description of the study content onboarding page"
+  },
+  "onboardingStudyContentSubtitle": "Organize, generate, and study",
+  "@onboardingStudyContentSubtitle": {
+    "description": "Subtitle of the study content onboarding page"
+  },
+  "onboardingStudyStepAddTitle": "Add Material",
+  "@onboardingStudyStepAddTitle": {
+    "description": "Step 1 title in study content onboarding page"
+  },
+  "onboardingStudyStepAddDescription": "Write sections or import from .quiz files",
+  "@onboardingStudyStepAddDescription": {
+    "description": "Step 1 description in study content onboarding page"
+  },
+  "onboardingStudyStepGenerateTitle": "AI Generate",
+  "@onboardingStudyStepGenerateTitle": {
+    "description": "Step 2 title in study content onboarding page"
+  },
+  "onboardingStudyStepGenerateDescription": "AI creates study sections from your documents",
+  "@onboardingStudyStepGenerateDescription": {
+    "description": "Step 2 description in study content onboarding page"
+  },
+  "onboardingStudyStepStudyTitle": "Study Generated Sections",
+  "@onboardingStudyStepStudyTitle": {
+    "description": "Step 3 title in study content onboarding page"
+  },
+  "onboardingStudyStepStudyDescription": "Navigate each section and reinforce your learning",
+  "@onboardingStudyStepStudyDescription": {
+    "description": "Step 3 description in study content onboarding page"
+  },
+  "onboardingStudyStepPdfTitle": "Export as PDF",
+  "@onboardingStudyStepPdfTitle": {
+    "description": "Step 4 title in study content onboarding page"
+  },
+  "onboardingStudyStepPdfDescription": "Download and share your study as a PDF file",
+  "@onboardingStudyStepPdfDescription": {
+    "description": "Step 4 description in study content onboarding page"
+  },
+  "onboardingAiAutoGenerateTitle": "Auto-Generate Questions",
+  "@onboardingAiAutoGenerateTitle": {
+    "description": "AI feature title in onboarding"
+  },
+  "onboardingAiAutoGenerateDescription": "From any text with Gemini or GPT",
+  "@onboardingAiAutoGenerateDescription": {
+    "description": "AI feature description in onboarding"
+  },
+  "onboardingAiStudyAssistantTitle": "AI Study Assistant",
+  "@onboardingAiStudyAssistantTitle": {
+    "description": "AI feature title in onboarding"
+  },
+  "onboardingAiStudyAssistantDescription": "Get explanations while you learn",
+  "@onboardingAiStudyAssistantDescription": {
+    "description": "AI feature description in onboarding"
+  },
+  "onboardingAiMultiLanguageTitle": "Multi-Language Support",
+  "@onboardingAiMultiLanguageTitle": {
+    "description": "AI feature title in onboarding"
+  },
+  "onboardingAiMultiLanguageDescription": "Generate in 18 different languages",
+  "@onboardingAiMultiLanguageDescription": {
+    "description": "AI feature description in onboarding"
+  },
+  "documentTooLongForProcessing": "The document might be too long to process in a single pass in this MVP.",
+  "@documentTooLongForProcessing": {
+    "description": "Error message when AI document processing fails due to document length"
+  },
+  "studyScreenCoverage": "Generated Content",
+  "@studyScreenCoverage": {
+    "description": "Label for the study generated content"
+  },
+  "aiStudyLanguageLabel": "Study Language",
+  "@aiStudyLanguageLabel": {
+    "description": "Label for the language selector in study generation"
+  },
+  "studyScreenStudyGuide": "Study Guide",
+  "@studyScreenStudyGuide": {
+    "description": "Label shown in the study index hero card"
+  },
+  "studyScreenSections": "Sections",
+  "@studyScreenSections": {
+    "description": "Label for the sections list header in study index"
+  },
+  "studyScreenChaptersCount": "{count} chapters",
+  "@studyScreenChaptersCount": {
+    "description": "Badge showing the number of chapters",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "studyScreenCompleted": "Completed",
+  "@studyScreenCompleted": {
+    "description": "Label for completed chunks counter in study index"
+  },
+  "studyScreenPendingSections": "Some sections are not yet generated",
+  "@studyScreenPendingSections": {
+    "description": "Warning shown in study index when some chunks are not yet generated"
+  },
+  "aiDifficultyTitle": "Difficulty Level",
+  "@aiDifficultyTitle": {
+    "description": "Title for the difficulty level section"
+  },
+  "aiDifficultyAutoTurnedOn": "Same difficulty as the document",
+  "@aiDifficultyAutoTurnedOn": {
+    "description": "Label when automatic difficulty is enabled"
+  },
+  "aiDifficultyAutoTurnedOff": "Manual difficulty mode",
+  "@aiDifficultyAutoTurnedOff": {
+    "description": "Label when automatic difficulty is disabled"
+  },
+  "aiDifficultyElementary": "Elementary School",
+  "@aiDifficultyElementary": {
+    "description": "Difficulty level: Elementary School"
+  },
+  "aiDifficultyHighSchool": "High School",
+  "@aiDifficultyHighSchool": {
+    "description": "Difficulty level: High School"
+  },
+  "aiDifficultyBachelors": "Bachelor's Degree",
+  "@aiDifficultyBachelors": {
+    "description": "Difficulty level: Bachelor's Degree"
+  },
+  "aiDifficultyUniversity": "University Degree",
+  "@aiDifficultyUniversity": {
+    "description": "Difficulty level: University Degree"
+  },
+  "aiDifficultyMasters": "Master's Degree",
+  "@aiDifficultyMasters": {
+    "description": "Difficulty level: Master's Degree"
+  },
+  "aiDifficultyDoctorate": "Doctorate",
+  "@aiDifficultyDoctorate": {
+    "description": "Difficulty level: Doctorate"
+  },
+  "aiDifficultyAutoDescription": "The difficulty level will be adjusted automatically according to the uploaded document",
+  "@aiDifficultyAutoDescription": {
+    "description": "Description for automatic difficulty mode"
+  },
+  "aiDifficultyManualDescription": "Select the difficulty level manually that best fits the content",
+  "@aiDifficultyManualDescription": {
+    "description": "Description for manual difficulty mode"
+  },
+  "chooseModeDialogTitle": "Choose Mode",
+  "@chooseModeDialogTitle": {
+    "description": "Title for the dialog that asks which mode to open when a file has both questions and study content"
+  },
+  "chooseModeDialogMessage": "This file contains both quiz questions and study content. Which mode would you like to open?",
+  "@chooseModeDialogMessage": {
+    "description": "Message for the choose mode dialog"
+  },
+  "studyModeSubtitle": "Review the material at your own pace",
+  "@studyModeSubtitle": {
+    "description": "Short subtitle for study mode in the mode selection dialog"
+  },
+  "examModeSubtitle": "Put your knowledge to the test",
+  "@examModeSubtitle": {
+    "description": "Short subtitle for exam/quiz mode in the mode selection dialog"
+  },
+  "dropHereToStudy": "Drop here to study the material at your own pace",
+  "@dropHereToStudy": {
+    "description": "Hint shown on the study zone of the drag overlay"
+  },
+  "dropHereToQuiz": "Drop here to put your knowledge to the test",
+  "@dropHereToQuiz": {
+    "description": "Hint shown on the quiz zone of the drag overlay"
+  },
+  "aiStudyGenerationTitle": "AI Study Generation",
+  "@aiStudyGenerationTitle": {
+    "description": "Title for the AI study generation dialog"
+  },
+  "reattachFileDialogTitle": "Original file required",
+  "@reattachFileDialogTitle": {
+    "description": "Title for the dialog asking the user to re-attach the original file"
+  },
+  "reattachFileDialogMessage": "To generate content for this section, please attach the original file used to create this study.",
+  "@reattachFileDialogMessage": {
+    "description": "Message for the reattach file dialog"
+  },
+  "fileHashMismatchError": "The selected file does not match the original file used to create this study.",
+  "@fileHashMismatchError": {
+    "description": "Error message when the hash of the attached file does not match"
+  },
+  "showMoreLabel": "Show more",
+  "@showMoreLabel": {
+    "description": "Label for expanding truncated text"
+  },
+  "showLessLabel": "Show less",
+  "@showLessLabel": {
+    "description": "Label for collapsing expanded text"
+  },
+  "studyScreenReminder": "Reminder",
+  "@studyScreenReminder": {
+    "description": "Title label for the reminder component in the study screen"
+  },
+  "studyScreenKeyDefinition": "Key Definition",
+  "@studyScreenKeyDefinition": {
+    "description": "Title label for the key definition component in the study screen"
+  },
+  "studyScreenImportant": "Important",
+  "@studyScreenImportant": {
+    "description": "Label for the warning/important component in the study screen"
+  },
+  "studyComponentNoItems": "No items",
+  "@studyComponentNoItems": {
+    "description": "Label shown when there are no items in a study component"
+  },
+  "studyComponentAdvantages": "Advantages",
+  "@studyComponentAdvantages": {
+    "description": "Header for the advantages section in a study component"
+  },
+  "studyComponentLimitations": "Limitations",
+  "@studyComponentLimitations": {
+    "description": "Header for the limitations section in a study component"
+  },
+  "studyPdfTableOfContents": "Table of Contents",
+  "@studyPdfTableOfContents": {
+    "description": "Title of the table of contents page in the exported PDF"
+  },
+  "aiStudyChapterSystemPrompt": "You are an AI study assistant helping a student understand the content of a study chapter. Explain concepts in depth, provide examples, and make connections to other parts of the study material when relevant. Respond in the same language you are asked in.",
+  "@aiStudyChapterSystemPrompt": {
+    "description": "System prompt for the AI study assistant when chatting about a study chapter"
+  },
+  "aiStudyChapterGuardrail": "Stay focused on the provided chapter content and study material. If the student's question relates to another chapter, mention the relevant chapter title.",
+  "@aiStudyChapterGuardrail": {
+    "description": "Guardrail instruction for the AI study chapter chat to keep the assistant on topic"
+  },
+  "askAIStudyTooltip": "Ask AI about this chapter",
+  "@askAIStudyTooltip": {
+    "description": "Tooltip for the Ask AI button shown in the study chapter view"
+  },
+  "aiErrorConnectionAborted": "The request was interrupted because the application was sent to the background. Please keep the application open while content is being generated.",
+  "@aiErrorConnectionAborted": {
+    "description": "Error message when a request is aborted because the app is minimized."
+  },
+  "noInternetConnection": "No internet connection. Please check your network settings and try again.",
+  "@noInternetConnection": {
+    "description": "Error message shown when the device has no internet connection."
+  },
+  "studyEditorToggleEdit": "Edit content",
+  "@studyEditorToggleEdit": {
+    "description": "Tooltip for the FAB button that enables study content edit mode"
+  },
+  "studyEditorExitEdit": "Exit edit mode",
+  "@studyEditorExitEdit": {
+    "description": "Tooltip for the FAB button that disables study content edit mode"
+  },
+  "studyEditorPages": "Pages",
+  "@studyEditorPages": {
+    "description": "Section header for the list of pages in the section page manager"
+  },
+  "studyEditorEmptyPages": "No pages yet. Tap + to add one.",
+  "@studyEditorEmptyPages": {
+    "description": "Empty state message in the section page manager"
+  },
+  "studyEditorComponents": "Components",
+  "@studyEditorComponents": {
+    "description": "Section header for the list of components in the component editor"
+  },
+  "studyEditorEmptyComponents": "No components on this page.",
+  "@studyEditorEmptyComponents": {
+    "description": "Empty state message in the component editor"
+  },
+  "studyEditorSaveChanges": "Save Changes",
+  "@studyEditorSaveChanges": {
+    "description": "Button label to save edited component properties"
+  },
+  "studyEditorEditParagraph": "Edit Paragraph",
+  "@studyEditorEditParagraph": {
+    "description": "Navigation header title for the paragraph property panel"
+  },
+  "studyEditorFieldTitle": "Title",
+  "@studyEditorFieldTitle": {
+    "description": "Label for the optional title field in component editors"
+  },
+  "studyEditorFieldBody": "Body text",
+  "@studyEditorFieldBody": {
+    "description": "Label for the main body text field in component editors"
+  },
+  "studyEditorAddPage": "Add Page",
+  "@studyEditorAddPage": {
+    "description": "Button label to add a new page to a section"
+  },
+  "studyEditorDeletePage": "Delete Page",
+  "@studyEditorDeletePage": {
+    "description": "Button label to delete a page from a section"
+  },
+  "studyEditorEditName": "Edit {name}",
+  "@studyEditorEditName": {
+    "description": "Navigation header title: Edit [section name]",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "studyEditorPageN": "Page {n}",
+  "@studyEditorPageN": {
+    "description": "Label for page number n in the section page manager",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "componentTypeSectionTitle": "Section Title",
+  "@componentTypeSectionTitle": {
+    "description": "Display name for the sectionTitle component type"
+  },
+  "componentTypeParagraph": "Paragraph",
+  "@componentTypeParagraph": {
+    "description": "Display name for the paragraph component type"
+  },
+  "componentTypeKeyDefinition": "Key Definition",
+  "@componentTypeKeyDefinition": {
+    "description": "Display name for the keyDefinition component type"
+  },
+  "componentTypeNumberedList": "Numbered List",
+  "@componentTypeNumberedList": {
+    "description": "Display name for the numberedList component type"
+  },
+  "componentTypeComparisonTable": "Comparison Table",
+  "@componentTypeComparisonTable": {
+    "description": "Display name for the comparisonTable component type"
+  },
+  "componentTypeQuote": "Quote",
+  "@componentTypeQuote": {
+    "description": "Display name for the quote component type"
+  },
+  "componentTypeWarning": "Warning",
+  "@componentTypeWarning": {
+    "description": "Display name for the warning component type"
+  },
+  "componentTypeFormula": "Formula",
+  "@componentTypeFormula": {
+    "description": "Display name for the formula component type"
+  },
+  "componentTypeTimeline": "Timeline",
+  "@componentTypeTimeline": {
+    "description": "Display name for the timeline component type"
+  },
+  "componentTypeProsCons": "Pros & Cons",
+  "@componentTypeProsCons": {
+    "description": "Display name for the prosCons component type"
+  },
+  "componentTypeKeyConcepts": "Key Concepts",
+  "@componentTypeKeyConcepts": {
+    "description": "Display name for the keyConcepts component type"
+  },
+  "componentTypeReminder": "Reminder",
+  "@componentTypeReminder": {
+    "description": "Display name for the reminder component type"
+  },
+  "componentTypeIconCards": "Icon Cards",
+  "@componentTypeIconCards": {
+    "description": "Display name for the iconCards component type"
+  },
+  "componentFieldSubtitle": "Subtitle",
+  "@componentFieldSubtitle": {
+    "description": "Form field label for subtitle"
+  },
+  "componentFieldTerm": "Term",
+  "@componentFieldTerm": {
+    "description": "Form field label for term (key definition)"
+  },
+  "componentFieldDefinition": "Definition",
+  "@componentFieldDefinition": {
+    "description": "Form field label for definition"
+  },
+  "componentFieldQuote": "Quote",
+  "@componentFieldQuote": {
+    "description": "Form field label for quote text"
+  },
+  "componentFieldAuthor": "Author",
+  "@componentFieldAuthor": {
+    "description": "Form field label for quote author"
+  },
+  "componentFieldEquation": "Equation",
+  "@componentFieldEquation": {
+    "description": "Form field label for formula equation"
+  },
+  "componentFieldEquationLabel": "Equation label",
+  "@componentFieldEquationLabel": {
+    "description": "Form field label for formula equation label"
+  },
+  "componentFieldExplanation": "Explanation",
+  "@componentFieldExplanation": {
+    "description": "Form field label for formula explanation"
+  },
+  "componentFieldItems": "Items",
+  "@componentFieldItems": {
+    "description": "Form section label for a list of items"
+  },
+  "componentFieldConcept": "Concept",
+  "@componentFieldConcept": {
+    "description": "Form field label for a single concept item"
+  },
+  "componentFieldEvents": "Events",
+  "@componentFieldEvents": {
+    "description": "Form section label for timeline events"
+  },
+  "componentFieldDate": "Date",
+  "@componentFieldDate": {
+    "description": "Form field label for timeline event date"
+  },
+  "componentFieldDescription": "Description",
+  "@componentFieldDescription": {
+    "description": "Form field label for item description"
+  },
+  "componentFieldCards": "Cards",
+  "@componentFieldCards": {
+    "description": "Form section label for icon cards"
+  },
+  "componentFieldPros": "Pros",
+  "@componentFieldPros": {
+    "description": "Form section label for pros list"
+  },
+  "componentFieldPro": "Pro",
+  "@componentFieldPro": {
+    "description": "Form field label for a single pro item"
+  },
+  "componentFieldCons": "Cons",
+  "@componentFieldCons": {
+    "description": "Form section label for cons list"
+  },
+  "componentFieldCon": "Con",
+  "@componentFieldCon": {
+    "description": "Form field label for a single con item"
+  },
+  "componentFieldColumns": "Columns",
+  "@componentFieldColumns": {
+    "description": "Form section label for table columns"
+  },
+  "componentFieldColumn": "Column",
+  "@componentFieldColumn": {
+    "description": "Form field label for a single table column"
+  },
+  "componentFieldRows": "Rows",
+  "@componentFieldRows": {
+    "description": "Form section label for table rows"
+  },
+  "componentFieldRow": "Row",
+  "@componentFieldRow": {
+    "description": "Form field label for a single table row"
+  },
+  "componentFieldLabel": "Label",
+  "@componentFieldLabel": {
+    "description": "Form field label for a row label in comparison table"
+  },
+  "componentFieldLabelColumn": "Label column",
+  "@componentFieldLabelColumn": {
+    "description": "Form field label for the header of the label column in a comparison table"
+  },
+  "componentFieldAdd": "Add {item}",
+  "@componentFieldAdd": {
+    "description": "Button label to add a new item to a list",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "componentFieldOptional": "optional",
+  "@componentFieldOptional": {
+    "description": "Label shown next to optional form fields"
+  },
+  "componentFieldRequired": "This field is required",
+  "@componentFieldRequired": {
+    "description": "Inline validation error shown below a required form field when left empty"
+  },
+  "addComponentTitle": "Add Component",
+  "@addComponentTitle": {
+    "description": "Title for the Add Component picker screen"
+  },
+  "addComponentsWithAI": "Add components with AI",
+  "@addComponentsWithAI": {
+    "description": "Button label to add study components using AI"
+  },
+  "duplicate": "Duplicate",
+  "@duplicate": {
+    "description": "Tooltip for the duplicate button in the component card"
+  },
+  "moveUp": "Move up",
+  "@moveUp": {
+    "description": "Tooltip for the move up button in the component card"
+  },
+  "moveDown": "Move down",
+  "@moveDown": {
+    "description": "Tooltip for the move down button in the component card"
+  },
+  "aiDifficultyRequiresFileTooltip": "Requires attaching a file to use this option",
+  "@aiDifficultyRequiresFileTooltip": {
+    "description": "Tooltip when auto difficulty is disabled due to missing file"
+  },
+  "exportAsPdf": "Export as PDF",
+  "@exportAsPdf": {
+    "description": "Button label to export study content as a PDF document"
+  },
+  "exportPdfSuccess": "PDF exported successfully",
+  "@exportPdfSuccess": {
+    "description": "Snackbar message shown when the PDF export succeeds"
+  },
+  "exportPdfError": "Failed to export PDF",
+  "@exportPdfError": {
+    "description": "Snackbar message shown when the PDF export fails"
+  },
+  "exportPdfOptionsIncludeStudy": "Include study",
+  "@exportPdfOptionsIncludeStudy": {
+    "description": "Switch label to include the study content pages in the exported PDF"
+  },
+  "exportPdfOptionsIncludeStudySubtitle": "Add the study content pages",
+  "@exportPdfOptionsIncludeStudySubtitle": {
+    "description": "Subtitle for the include study switch in the export PDF dialog"
+  },
+  "exportPdfOptionsTitle": "Export as PDF",
+  "@exportPdfOptionsTitle": {
+    "description": "Title of the export PDF options dialog"
+  },
+  "exportPdfOptionsIncludeQuestions": "Include questions page",
+  "@exportPdfOptionsIncludeQuestions": {
+    "description": "Switch label to include a questions page in the exported PDF"
+  },
+  "exportPdfOptionsIncludeQuestionsSubtitle": "Add a page with all quiz questions",
+  "@exportPdfOptionsIncludeQuestionsSubtitle": {
+    "description": "Subtitle for the include questions switch in the export PDF dialog"
+  },
+  "exportPdfOptionsIncludeAnswers": "Include answers",
+  "@exportPdfOptionsIncludeAnswers": {
+    "description": "Switch label to include correct answers in the questions page"
+  },
+  "exportPdfOptionsIncludeAnswersSubtitle": "Add a separate page with the correct answers",
+  "@exportPdfOptionsIncludeAnswersSubtitle": {
+    "description": "Subtitle for the include answers switch in the export PDF dialog"
+  },
+  "exportPdfQuestionsPageTitle": "Questions",
+  "@exportPdfQuestionsPageTitle": {
+    "description": "Section title for the questions page in the exported PDF"
+  },
+  "exportPdfAnswersLabel": "Answers",
+  "@exportPdfAnswersLabel": {
+    "description": "Title of the answers page in the exported PDF"
+  },
+  "exportButton": "Export",
+  "@exportButton": {
+    "description": "Label for the Export button in the export PDF options dialog"
+  },
+  "openInQuizdyApp": "Open in the Quizdy App",
+  "@openInQuizdyApp": {
+    "description": "Text displayed in the smart web banner to open the native app."
+  },
+  "open": "Open",
+  "@open": {
+    "description": "Text for the open button."
+  },
+  "installApp": "Install App",
+  "@installApp": {
+    "description": "Label for the button to install the app from the store."
+  },
+  "updateAvailableTitle": "Update available",
+  "@updateAvailableTitle": {
+    "description": "Title shown in the update banner when a newer app version is available."
+  },
+  "updateAvailableMessage": "Version {version} of Quizdy is available.",
+  "@updateAvailableMessage": {
+    "description": "Subtitle in the update banner indicating which version is available.",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateButton": "Update",
+  "@updateButton": {
+    "description": "Label for the update button in the update banner."
+  },
+  "forceUpdateTitle": "Update required",
+  "@forceUpdateTitle": {
+    "description": "Title of the force update dialog."
+  },
+  "forceUpdateMessage": "A mandatory update is required to continue using Quizdy. Please update the app.",
+  "@forceUpdateMessage": {
+    "description": "Body message of the force update dialog."
+  },
+  "srsStatsTitle": "Statistics",
+  "@srsStatsTitle": {
+    "description": "Title of the Spaced Repetition Stats screen"
+  },
+  "srsResetAllStatsTooltip": "Reset All Stats",
+  "@srsResetAllStatsTooltip": {
+    "description": "Tooltip for the button to reset all SRS stats"
+  },
+  "srsResetButton": "Reset",
+  "@srsResetButton": {
+    "description": "Label for the reset confirm button in SRS dialogs"
+  },
+  "srsDeleteAllStatsTooltip": "Delete All Stats",
+  "@srsDeleteAllStatsTooltip": {
+    "description": "Tooltip for the button to delete all SRS stats"
+  },
+  "srsNoStatsAvailable": "No SRS statistics available yet.",
+  "@srsNoStatsAvailable": {
+    "description": "Message displayed when there are no SRS statistics available."
+  },
+  "srsEmptyStateTitle": "No data to show yet",
+  "@srsEmptyStateTitle": {
+    "description": "Title for the empty state in SRS statistics"
+  },
+  "srsEmptyStateSubtitle": "Complete your first study session or take an exam to start tracking your learning progress.",
+  "@srsEmptyStateSubtitle": {
+    "description": "Subtitle for the empty state in SRS statistics"
+  },
+  "srsResetStatsTitle": "Reset Stats?",
+  "@srsResetStatsTitle": {
+    "description": "Title for the reset stats confirmation dialog"
+  },
+  "srsResetStatsContent": "This will reset all Spaced Repetition data for this file to zero, but keep the history list. Are you sure?",
+  "@srsResetStatsContent": {
+    "description": "Content for the reset stats confirmation dialog"
+  },
+  "srsDeleteStatsTitle": "Delete Stats?",
+  "@srsDeleteStatsTitle": {
+    "description": "Title for the delete stats confirmation dialog"
+  },
+  "srsDeleteStatsContent": "This will completely delete all Spaced Repetition data for this file. Are you sure?",
+  "@srsDeleteStatsContent": {
+    "description": "Content for the delete stats confirmation dialog"
+  },
+  "srsResetAllStatsDialogTitle": "Reset All Stats?",
+  "@srsResetAllStatsDialogTitle": {
+    "description": "Title for the reset ALL stats confirmation dialog"
+  },
+  "srsResetAllStatsDialogContent": "This will reset ALL Spaced Repetition data across all files to zero, keeping the history list. Are you sure?",
+  "@srsResetAllStatsDialogContent": {
+    "description": "Content for the reset ALL stats confirmation dialog"
+  },
+  "srsDeleteAllStatsDialogTitle": "Delete All Stats?",
+  "@srsDeleteAllStatsDialogTitle": {
+    "description": "Title for the delete ALL stats confirmation dialog"
+  },
+  "srsDeleteAllStatsDialogContent": "This will completely delete ALL Spaced Repetition data across all files. Are you sure?",
+  "@srsDeleteAllStatsDialogContent": {
+    "description": "Content for the delete ALL stats confirmation dialog"
+  },
+  "srsResetFileStatsTooltip": "Reset File Stats",
+  "@srsResetFileStatsTooltip": {
+    "description": "Tooltip for the button to reset stats for a specific file"
+  },
+  "srsDeleteFileStatsTooltip": "Delete File Stats",
+  "@srsDeleteFileStatsTooltip": {
+    "description": "Tooltip for the button to delete stats for a specific file"
+  },
+  "srsDueNow": "Due Now",
+  "@srsDueNow": {
+    "description": "Label indicating how many questions are due for review now"
+  },
+  "srsRetention": "Hit Rate",
+  "@srsRetention": {
+    "description": "Label indicating the retention rate percentage"
+  },
+  "srsIndividualQuestions": "Individual Questions",
+  "@srsIndividualQuestions": {
+    "description": "Header for the individual questions list in the stats card"
+  },
+  "srsQuestionId": "Question ID: {id}",
+  "@srsQuestionId": {
+    "description": "Fallback text showing the question ID when the text is not available",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "srsIntervalShort": "Int:",
+  "@srsIntervalShort": {
+    "description": "Short label for Interval in the stats chip"
+  },
+  "srsEaseShort": "Ease:",
+  "@srsEaseShort": {
+    "description": "Short label for Ease Factor in the stats chip"
+  },
+  "srsDueShort": "Due:",
+  "@srsDueShort": {
+    "description": "Short label for Due Date in the stats chip"
+  },
+  "srsIntervalTooltip": "Interval in days until the next review",
+  "@srsIntervalTooltip": {
+    "description": "Tooltip explaining what the Interval means"
+  },
+  "srsEaseTooltip": "Ease Factor (multiplier for the next interval)",
+  "@srsEaseTooltip": {
+    "description": "Tooltip explaining what the Ease Factor means"
+  },
+  "srsDueTooltip": "The date when this question is scheduled for review",
+  "@srsDueTooltip": {
+    "description": "Tooltip explaining what the Due Date means"
+  },
+  "srsCorrect": "{count} Correct",
+  "@srsCorrect": {
+    "description": "Label showing the number of correct answers",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "srsIncorrect": "{count} Incorrect",
+  "@srsIncorrect": {
+    "description": "Label showing the number of incorrect answers",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "srsQuestions": "Questions",
+  "@srsQuestions": {
+    "description": "Label for the total questions metric"
+  },
+  "modeGeneratesStats": "Generates SRS Stats",
+  "@modeGeneratesStats": {
+    "description": "Indicates that the mode generates Spaced Repetition statistics"
+  },
+  "modeNoStats": "No Stats Generated",
+  "@modeNoStats": {
+    "description": "Indicates that the mode does not generate statistics"
+  },
+  "linkStudySection": "Link to study section",
+  "@linkStudySection": {
+    "description": "Label for the dropdown to link a question to a study section"
+  },
+  "noStudySection": "None",
+  "@noStudySection": {
+    "description": "Option in the dropdown to not link the question to any study section"
+  },
+  "srsSortTooltip": "Sort",
+  "srsSortByName": "Name (A-Z)",
+  "srsSortBySectionOrder": "Section order",
+  "srsSortByPendingQuestions": "Pending questions",
+  "srsSortByHitRate": "Hit rate",
+  "srsSortAscending": "Ascending",
+  "srsSortDescending": "Descending",
+  "srsSortTooltip": "Sort",
+  "@srsSortTooltip": {
+    "description": "Tooltip for the sort button in SRS stats appbar"
+  },
+  "srsSortByName": "Name (A-Z)",
+  "@srsSortByName": {
+    "description": "Sort option: alphabetical by name"
+  },
+  "srsSortBySectionOrder": "Section order",
+  "@srsSortBySectionOrder": {
+    "description": "Sort option: original section order"
+  },
+  "srsSortByPendingQuestions": "Pending questions",
+  "@srsSortByPendingQuestions": {
+    "description": "Sort option: by number of pending (due) questions"
+  },
+  "srsSortByHitRate": "Hit rate",
+  "@srsSortByHitRate": {
+    "description": "Sort option: by hit rate percentage"
+  },
+  "srsSortAscending": "Ascending",
+  "@srsSortAscending": {
+    "description": "Sort direction: ascending"
+  },
+  "srsSortDescending": "Descending",
+  "@srsSortDescending": {
+    "description": "Sort direction: descending"
+  },
+  "srsUnassignedSection": "Unassigned",
+  "@srsUnassignedSection": {
+    "description": "Label shown when a question has no study section assigned"
+  }
+}
